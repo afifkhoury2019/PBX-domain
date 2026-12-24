@@ -739,6 +739,9 @@ pages.settings = {
         <label class="check"><input type="checkbox" name="gsmEnabled" ${s.gsmEnabled ? "checked" : ""}> Use the GSM dongle</label>
         <div class="modal-actions"><button class="btn primary">Save</button></div></form></div>
       <div class="card"><h3>Administrator</h3><p class="sub">Signed in as <b>${esc(s.adminUser)}</b>.</p><button class="btn" id="pw">Change password</button></div>
+      <div class="card"><h3>Restart / reboot</h3><p class="sub">Restart the phone system after a change, or reboot the whole board.
+        Calls in progress are cut; phones reconnect by themselves.</p>
+        <div class="row"><button class="btn" id="sysRestart">↻ Restart PBX</button><button class="btn danger" id="sysReboot">⏻ Reboot board</button></div></div>
       <div class="card"><h3>Backup</h3><p class="sub">Extensions, ring groups, IVRs and settings.</p>
         <div class="row"><a class="btn" href="/api/backup" download>Download backup</a><label class="btn" style="margin:0">Restore…<input type="file" id="restore" accept=".json" hidden></label></div></div>
     </div>`;
@@ -746,9 +749,25 @@ pages.settings = {
       e.preventDefault(); const cur = await api("/settings"); Object.assign(cur, formData(e.target));
       cur.extraSipPorts = String(cur.extraSipPortsText || "").split(/[ ,;]+/).map(Number).filter(n => n > 0 && n < 65536); delete cur.extraSipPortsText;
       const r = await api("/settings", { method: "PUT", body: cur });
-      toast(r.restartNeeded ? "Saved — restart AFIF-PBX (tray icon → Restart) to apply" : "Saved");
+      toast(r.restartNeeded ? "Saved — press Restart PBX below to apply" : "Saved");
     }));
     $("#pw").addEventListener("click", () => changePasswordDialog(false));
+    const comeBack = (seconds, label) => {
+      const until = Date.now() + seconds * 1000;
+      toast(label + " — this page reloads when AFIF-PBX is back");
+      setTimeout(function poll() {
+        fetch("/api/status", { cache: "no-store" }).then(r => { if (r.ok || r.status === 401) location.reload(); else throw 0; })
+          .catch(() => { if (Date.now() < until) setTimeout(poll, 3000); else toast("AFIF-PBX is not back yet — refresh the page in a minute", true); });
+      }, seconds > 60 ? 30000 : 6000);
+    };
+    $("#sysRestart").addEventListener("click", run(async () => {
+      if (!confirm("Restart AFIF-PBX now?\nCalls in progress will be cut; phones reconnect within a minute.")) return;
+      await api("/system/restart", { method: "POST" }); comeBack(90, "Restarting AFIF-PBX");
+    }));
+    $("#sysReboot").addEventListener("click", run(async () => {
+      if (!confirm("Reboot the whole board now?\nThe phone system, Node-RED and the dashboard stop for about 2 minutes.")) return;
+      await api("/system/reboot", { method: "POST" }); comeBack(300, "Rebooting the board");
+    }));
     $("#restore").addEventListener("change", run(async e => {
       const file = e.target.files[0]; if (!file || !confirm("Replace the current configuration with this backup?")) return;
       const r = await fetch("/api/restore", { method: "POST", body: await file.text(), headers: { "Content-Type": "application/json" } });

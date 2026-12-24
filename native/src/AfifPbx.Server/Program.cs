@@ -646,6 +646,52 @@ api.MapPost("/transports", (TransportRequest req) =>
     });
 });
 
+// ---------------------------------------------------------------- restart / reboot (signed-in panel users)
+// Restart: AFIF-PBX shuts down cleanly with exit code 75 and systemd starts it again (Restart=always/on-failure).
+api.MapPost("/system/restart", (HttpContext ctx) =>
+{
+    if (!OperatingSystem.IsLinux())
+        return Results.Json(new { error = "Restart from the panel works on the Linux board. On Windows use the tray icon → Restart." }, statusCode: 501);
+    app.Logger.LogWarning("Restart requested from the panel by {Ip}", ctx.Connection.RemoteIpAddress);
+    _ = Task.Run(async () =>
+    {
+        await Task.Delay(1500);                     // let the answer reach the browser first
+        Environment.ExitCode = 75;
+        app.Lifetime.StopApplication();
+        await Task.Delay(TimeSpan.FromSeconds(20)); // still here? stop hard
+        Environment.Exit(75);
+    });
+    return Results.Ok(new { message = "Restarting AFIF-PBX…" });
+});
+
+// Reboot: needs /etc/sudoers.d/afif-pbx (installed by deploy/install.sh):
+//   afif-pbx ALL=(root) NOPASSWD: /usr/bin/systemctl reboot
+api.MapPost("/system/reboot", async (HttpContext ctx) =>
+{
+    if (!OperatingSystem.IsLinux())
+        return Results.Json(new { error = "Reboot from the panel works on the Linux board only." }, statusCode: 501);
+    static async Task<int> Sudo(string args)
+    {
+        var psi = new System.Diagnostics.ProcessStartInfo("sudo", args)
+        { RedirectStandardOutput = true, RedirectStandardError = true, UseShellExecute = false };
+        using var p = System.Diagnostics.Process.Start(psi)!;
+        await p.WaitForExitAsync().WaitAsync(TimeSpan.FromSeconds(10));
+        return p.ExitCode;
+    }
+    int allowed;
+    try { allowed = await Sudo("-n -l /usr/bin/systemctl reboot"); } catch { allowed = -1; }
+    if (allowed != 0)
+        return Results.Json(new { error = "This board does not allow AFIF-PBX to reboot it yet. Run as root: echo 'afif-pbx ALL=(root) NOPASSWD: /usr/bin/systemctl reboot' > /etc/sudoers.d/afif-pbx && chmod 440 /etc/sudoers.d/afif-pbx" }, statusCode: 409);
+    app.Logger.LogWarning("Board reboot requested from the panel by {Ip}", ctx.Connection.RemoteIpAddress);
+    _ = Task.Run(async () =>
+    {
+        await Task.Delay(1500);
+        try { await Sudo("-n /usr/bin/systemctl reboot"); }
+        catch (Exception ex) { app.Logger.LogError(ex, "Reboot failed"); }
+    });
+    return Results.Ok(new { message = "Rebooting the board…" });
+});
+
 // ---------------------------------------------------------------- Telegram
 api.MapGet("/telegram", () => telegram.Status());
 api.MapPost("/telegram", (TelegramRequest req) =>

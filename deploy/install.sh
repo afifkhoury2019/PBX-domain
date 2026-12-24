@@ -122,13 +122,18 @@ SupplementaryGroups=dialout audio
 WorkingDirectory=/opt/afif-pbx
 Environment=AFIF_PBX_DATA=/var/lib/afif-pbx
 ExecStart=/opt/afif-pbx/AFIF-PBX-Service --data /var/lib/afif-pbx
-Restart=on-failure
+Restart=always
 RestartSec=3
 TimeoutStopSec=20
 
 [Install]
 WantedBy=multi-user.target
 EOS
+
+# the panel's "Reboot board" button may run exactly this one command as root
+echo 'afif-pbx ALL=(root) NOPASSWD: /usr/bin/systemctl reboot' >/etc/sudoers.d/afif-pbx
+chmod 440 /etc/sudoers.d/afif-pbx
+visudo -cf /etc/sudoers.d/afif-pbx >/dev/null || rm -f /etc/sudoers.d/afif-pbx
 
 cat >/etc/udev/rules.d/99-afif-pbx.rules <<'EOS'
 # Huawei E303: switch the virtual CD-ROM (12d1:1f01) to modem mode.
