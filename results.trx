@@ -1,0 +1,1719 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="cbf054af-f430-4b9a-ab8e-de4b8447d553" name="@runnervmee2he 2026-12-25 06:23:25" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-25T06:23:25.6529543+00:00" queuing="2026-12-25T06:23:25.6529545+00:00" start="2026-12-25T06:23:22.2667299+00:00" finish="2026-12-25T06:23:48.6087418+00:00" />
+  <TestSettings name="default" id="75e50cec-a833-4644-b920-11f7bf59364d">
+    <Deployment runDeploymentRoot="_runnervmee2he_2026-12-25_06_23_25" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="9536ad01-224b-46b8-92e2-e063d734a380" testId="a0855bed-1484-cefe-f9c8-61dfec685300" testName="AfifPbx.Tests.CallTests.Calling_an_outside_number_uses_the_gsm_line" computerName="runnervmee2he" duration="00:00:01.0897378" startTime="2026-12-25T06:23:46.3108146+00:00" endTime="2026-12-25T06:23:46.3108159+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9536ad01-224b-46b8-92e2-e063d734a380">
+      <Output>
+        <StdOut>06:23:45.247 [Information] SIP: SIP server listening on 127.0.0.1:46810
+06:23:45.248 [Information] SIP: Secure network SIP 46810 → 127.0.0.1:37479
+06:23:45.248 [Debug] GSM: AT &gt; AT
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; ATZ
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; ATE0
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CMEE=0
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CGMI
+06:23:45.249 [Debug] GSM: AT &lt; huawei
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CGMM
+06:23:45.249 [Debug] GSM: AT &lt; E303
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CGMR
+06:23:45.249 [Debug] GSM: AT &lt; 21.157.00.00.00
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CGSN
+06:23:45.249 [Debug] GSM: AT &lt; 861234567890123
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CPIN?
+06:23:45.249 [Debug] GSM: AT &lt; +CPIN: READY
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CIMI
+06:23:45.249 [Debug] GSM: AT &lt; 416011234567890
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT^CVOICE?
+06:23:45.249 [Debug] GSM: AT &lt; ^CVOICE:0,8000,16,20
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT^DDSETEX=0
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CHUP
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Information] GSM: GSM startup call cleanup: OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+COPS=3,0
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CREG=2
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CLIP=1
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CCWA=0
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CSSN=1,1
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CMGF=0
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CPMS="SM","SM","SM"
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.249 [Debug] GSM: AT &gt; AT+CNMI=2,1,0,2,0
+06:23:45.249 [Debug] GSM: AT &lt; OK
+06:23:45.250 [Debug] GSM: AT &gt; AT+CNUM
+06:23:45.250 [Debug] GSM: AT &lt; +CNUM: "","+962790000000",145
+06:23:45.250 [Debug] GSM: AT &lt; OK
+06:23:45.250 [Debug] GSM: AT &gt; AT+CSQ
+06:23:45.250 [Debug] GSM: AT &lt; +CSQ: 21,99
+06:23:45.250 [Debug] GSM: AT &lt; OK
+06:23:45.250 [Debug] GSM: AT &gt; AT+CREG?
+06:23:45.250 [Debug] GSM: AT &lt; +CREG: 2,1,"1A2B","3C4D"
+06:23:45.250 [Debug] GSM: AT &lt; OK
+06:23:45.250 [Debug] GSM: AT &gt; AT+COPS?
+06:23:45.250 [Debug] GSM: AT &lt; +COPS: 0,0,"Zain JO",2
+06:23:45.250 [Debug] GSM: AT &lt; OK
+06:23:45.250 [Debug] GSM: AT &gt; AT+CMGL=4
+06:23:45.250 [Debug] GSM: AT &lt; OK
+06:23:45.250 [Debug] GSM: AT &gt; AT+CMGL=4
+06:23:45.250 [Debug] GSM: AT &lt; OK
+06:23:45.250 [Information] GSM: GSM dongle ready: huawei E303 on FAKE-AT/FAKE-AUDIO
+06:23:45.350 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:46810, callback period 115s.
+06:23:45.350 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:46810.
+06:23:45.350 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:46810 at udp:127.0.0.1:46810 for sip:100@127.0.0.1:46810.
+06:23:45.350 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:46810.
+06:23:45.351 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:40598)
+06:23:45.351 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:46810.
+06:23:45.351 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:46810 in 114s.
+06:23:45.351 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:41044 started.
+06:23:45.351 [lib Debug] SIPClientUserAgent: SIPClientUserAgent attempting to resolve 127.0.0.1:46810.
+06:23:45.351 [lib Debug] SIPClientUserAgent: SIPClientUserAgent resolved 127.0.0.1:46810 to udp:127.0.0.1:46810 in 0.01ms.
+06:23:45.351 [lib Debug] SIPUserAgent: Setting ring timeout of 20s.
+06:23:45.351 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:0791234567@127.0.0.1:46810.
+06:23:45.352 [Information] SIP: SIP in INVITE udp:127.0.0.1:40598 call 0a3d3321cdcd4eefa171192325543b1e: c=IN IP4 127.0.0.1 | m=audio 41044 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:45.352 [Information] SIP: SIP out 401 udp:127.0.0.1:40598 call 0a3d3321cdcd4eefa171192325543b1e contact (none): Unauthorised
+06:23:45.355 [lib Debug] SIPClientUserAgent: Response 401 Unauthorised for sip:0791234567@127.0.0.1:46810.
+06:23:45.355 [Information] SIP: SIP in ACK udp:127.0.0.1:40598 call 0a3d3321cdcd4eefa171192325543b1e
+06:23:45.355 [Information] SIP: SIP in INVITE udp:127.0.0.1:40598 call 0a3d3321cdcd4eefa171192325543b1e: c=IN IP4 127.0.0.1 | m=audio 41044 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:45.355 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:45.355 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:45.356 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:0791234567@127.0.0.1:46810.
+06:23:45.356 [lib Information] SIPUserAgent: Call attempt to sip:0791234567@127.0.0.1:46810 received a trying response INVITE 100 Trying.
+06:23:45.356 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10000 started.
+06:23:45.356 [Information] SIP: Call from 100 to 0791234567
+06:23:45.356 [Information] Calls: Call d972f298b9fa: sip:100[119c742219] → gsm:0791234567
+06:23:45.359 [Debug] GSM: AT &gt; ATD0791234567;
+06:23:45.359 [Debug] GSM: AT &lt; OK
+06:23:45.359 [Debug] GSM: AT &lt; ^ORIG:1,0
+06:23:45.359 [Information] GSM: GSM call: dialing (^ORIG:1,0)
+06:23:45.406 [Information] SIP: SIP out 180 udp:127.0.0.1:40598 call 0a3d3321cdcd4eefa171192325543b1e contact sip:127.0.0.1:46810: Ringing
+06:23:45.406 [lib Debug] SIPClientUserAgent: Information response 180 Ringing for sip:0791234567@127.0.0.1:46810.
+06:23:45.406 [lib Information] SIPUserAgent: Call attempt to sip:0791234567@127.0.0.1:46810 received a ringing response INVITE 180 Ringing.
+06:23:45.559 [Debug] GSM: AT &lt; ^CONF:1
+06:23:45.559 [Information] GSM: GSM call: alerting (ringing at the far end)
+06:23:45.559 [Debug] GSM: AT &gt; AT^DDSETEX=2
+06:23:45.559 [Debug] GSM: AT &lt; OK
+06:23:45.559 [Information] GSM: GSM voice path enabled (DDSETEX=2)
+06:23:45.560 [lib Debug] SIPServerUserAgent: UAS call ignoring progress response with status of Ringing(180) as already in Proceeding.
+06:23:45.959 [Debug] GSM: AT &lt; ^CONN:1,0
+06:23:45.959 [Information] GSM: GSM call: answered
+06:23:45.959 [Debug] GSM: AT &gt; AT^DDSETEX=2
+06:23:45.960 [Debug] GSM: AT &lt; OK
+06:23:45.960 [Information] GSM: GSM voice path enabled (DDSETEX=2)
+06:23:45.960 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:41044 and control destination 127.0.0.1:41045.
+06:23:45.960 [Information] SIP: Leg sip:100[119c742219] answered: local 127.0.0.1:10000 → remote 127.0.0.1:41044, codec PCMU
+06:23:45.960 [Information] Calls: Call d972f298b9fa: connected sip:100[119c742219] ⇄ gsm:0791234567[2d3ea5ddca]
+06:23:45.961 [Information] GSM: GSM audio TX started
+06:23:45.965 [Information] GSM: GSM audio RX started
+06:23:46.007 [Information] SIP: SIP out 200 udp:127.0.0.1:40598 call 0a3d3321cdcd4eefa171192325543b1e contact sip:127.0.0.1:46810: c=IN IP4 127.0.0.1 | m=audio 10000 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:46.007 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:0791234567@127.0.0.1:46810.
+06:23:46.007 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10000 and control destination 127.0.0.1:10001.
+06:23:46.007 [lib Information] SIPUserAgent: Call attempt to sip:0791234567@127.0.0.1:46810 was answered.
+06:23:46.007 [Information] SIP: SIP in ACK udp:127.0.0.1:40598 call 0a3d3321cdcd4eefa171192325543b1e
+06:23:46.007 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1545542620 remote RTP endpoint 127.0.0.1:41044.
+06:23:46.007 [Information] SIP: Leg sip:100[119c742219]: first RTP from 127.0.0.1:41044
+06:23:46.022 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 118519969 remote RTP endpoint 127.0.0.1:10000.
+06:23:46.308 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:10001.
+06:23:46.308 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 41044, Control receiver on port 41045. Reason: call hungup.
+06:23:46.308 [lib Debug] RTPSession: RTCP BYE received for SSRC 1545542620, reason call hungup.
+06:23:46.308 [Information] SIP: SIP in BYE udp:127.0.0.1:40598 call 0a3d3321cdcd4eefa171192325543b1e reason: (none)
+06:23:46.308 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:46810 SIP/2.0.
+06:23:46.308 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:41045.
+06:23:46.308 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10000, Control receiver on port 10001. Reason: normal.
+06:23:46.308 [Information] SIP: Leg sip:100[119c742219]: media closed (normal)
+06:23:46.308 [Information] SIP: Leg sip:100[119c742219] ended (hangup): received 16 RTP packets, sent 18 frames, 0 send errors
+06:23:46.309 [Information] Calls: Call d972f298b9fa: bridge ended (sip:100[119c742219]: hangup; gsm:0791234567[2d3ea5ddca]: up)
+06:23:46.309 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:46810.
+06:23:46.309 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:46810.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="158b6209-cba8-4567-a447-e32479cc90e1" testId="c4c29cd5-47fc-38a2-2461-29fdbee10395" testName="AfifPbx.Tests.TelegramTests.Nothing_is_sent_when_switched_off" computerName="runnervmee2he" duration="00:00:00.0042891" startTime="2026-12-25T06:23:47.8001113+00:00" endTime="2026-12-25T06:23:47.8001116+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="158b6209-cba8-4567-a447-e32479cc90e1" />
+    <UnitTestResult executionId="f1759854-b48e-4d69-9b5b-3e09cc646970" testId="5076654c-9698-342d-9312-809915004346" testName="AfifPbx.Tests.SmsPduTests.Decodes_gsm7_reference_pdu" computerName="runnervmee2he" duration="00:00:00.0000952" startTime="2026-12-25T06:23:25.6541047+00:00" endTime="2026-12-25T06:23:25.6541050+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f1759854-b48e-4d69-9b5b-3e09cc646970" />
+    <UnitTestResult executionId="67a38ac8-8b38-4414-b3c0-9bbf3a6a1473" testId="62049dc0-88a6-ae98-a077-536bd9184233" testName="AfifPbx.Tests.CallTests.Ring_group_rings_every_member_and_connects_the_one_who_answers" computerName="runnervmee2he" duration="00:00:00.3969329" startTime="2026-12-25T06:23:43.7206304+00:00" endTime="2026-12-25T06:23:43.7206307+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="67a38ac8-8b38-4414-b3c0-9bbf3a6a1473">
+      <Output>
+        <StdOut>06:23:43.354 [Information] SIP: SIP server listening on 127.0.0.1:58545
+06:23:43.355 [Information] SIP: Secure network SIP 58545 → 127.0.0.1:49641
+06:23:43.357 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:102@127.0.0.1:58545, callback period 115s.
+06:23:43.357 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:102@127.0.0.1:58545.
+06:23:43.357 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:58545 at udp:127.0.0.1:58545 for sip:102@127.0.0.1:58545.
+06:23:43.357 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:102@127.0.0.1:58545.
+06:23:43.358 [Information] SIP: Extension 102 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:52322)
+06:23:43.358 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:102@127.0.0.1:58545.
+06:23:43.358 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:102@127.0.0.1:58545 in 114s.
+06:23:43.358 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:58545, callback period 115s.
+06:23:43.359 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:58545.
+06:23:43.359 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:58545 at udp:127.0.0.1:58545 for sip:100@127.0.0.1:58545.
+06:23:43.359 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:58545.
+06:23:43.359 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:53992)
+06:23:43.359 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:58545.
+06:23:43.359 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:58545 in 114s.
+06:23:43.359 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:101@127.0.0.1:58545, callback period 115s.
+06:23:43.359 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:101@127.0.0.1:58545.
+06:23:43.359 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:58545 at udp:127.0.0.1:58545 for sip:101@127.0.0.1:58545.
+06:23:43.360 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:101@127.0.0.1:58545.
+06:23:43.360 [Information] SIP: Extension 101 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:48035)
+06:23:43.360 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:101@127.0.0.1:58545.
+06:23:43.360 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:101@127.0.0.1:58545 in 114s.
+06:23:43.360 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:60402 started.
+06:23:43.361 [lib Debug] SIPClientUserAgent: SIPClientUserAgent attempting to resolve 127.0.0.1:58545.
+06:23:43.361 [lib Debug] SIPClientUserAgent: SIPClientUserAgent resolved 127.0.0.1:58545 to udp:127.0.0.1:58545 in 0.01ms.
+06:23:43.361 [lib Debug] SIPUserAgent: Setting ring timeout of 20s.
+06:23:43.361 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:600@127.0.0.1:58545.
+06:23:43.361 [Information] SIP: SIP in INVITE udp:127.0.0.1:52322 call d253f62593594057b7db696f9713108d: c=IN IP4 127.0.0.1 | m=audio 60402 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.361 [Information] SIP: SIP out 401 udp:127.0.0.1:52322 call d253f62593594057b7db696f9713108d contact (none): Unauthorised
+06:23:43.361 [lib Debug] SIPClientUserAgent: Response 401 Unauthorised for sip:600@127.0.0.1:58545.
+06:23:43.361 [Information] SIP: SIP in ACK udp:127.0.0.1:52322 call d253f62593594057b7db696f9713108d
+06:23:43.361 [Information] SIP: SIP in INVITE udp:127.0.0.1:52322 call d253f62593594057b7db696f9713108d: c=IN IP4 127.0.0.1 | m=audio 60402 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.361 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:43.362 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:43.362 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10000 started.
+06:23:43.362 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:600@127.0.0.1:58545.
+06:23:43.362 [lib Information] SIPUserAgent: Call attempt to sip:600@127.0.0.1:58545 received a trying response INVITE 100 Trying.
+06:23:43.362 [Information] SIP: Call from 102 to 600
+06:23:43.362 [Information] Calls: Call 0dc44ec25314: sip:102[e430d45213] → rg:600
+06:23:43.362 [lib Debug] SIPServerUserAgent: UAS call ignoring progress response with status of Ringing(180) as already in Proceeding.
+06:23:43.362 [lib Warning] NetServices: Address already in use exception attempting to bind socket, attempt 0.
+06:23:43.362 [lib Warning] NetServices: CreateRtpSocket failed to create and bind RTP socket(s) on 127.0.0.1:0, bind attempt 1.
+06:23:43.362 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10002 started.
+06:23:43.362 [lib Debug] SIPUserAgent: Setting ring timeout of 8s.
+06:23:43.362 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:127.0.0.1:53992.
+06:23:43.362 [lib Warning] NetServices: Address already in use exception attempting to bind socket, attempt 0.
+06:23:43.362 [lib Warning] NetServices: CreateRtpSocket failed to create and bind RTP socket(s) on 127.0.0.1:0, bind attempt 1.
+06:23:43.363 [Information] SIP: SIP out INVITE udp:127.0.0.1:53992 call 67cfcda015e34818a244296a2775e142: c=IN IP4 127.0.0.1 | m=audio 10002 RTP/AVP 0 8 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:8 PCMA/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.363 [lib Warning] NetServices: Address already in use exception attempting to bind socket, attempt 0.
+06:23:43.363 [lib Warning] NetServices: CreateRtpSocket failed to create and bind RTP socket(s) on 127.0.0.1:0, bind attempt 2.
+06:23:43.363 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10004 started.
+06:23:43.363 [Information] SIP: SIP out 180 udp:127.0.0.1:52322 call d253f62593594057b7db696f9713108d contact sip:127.0.0.1:58545: Ringing
+06:23:43.363 [lib Debug] SIPUserAgent: Setting ring timeout of 8s.
+06:23:43.363 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:127.0.0.1:48035.
+06:23:43.363 [lib Information] SIPUserAgent: Incoming call request: udp:127.0.0.1:53992&lt;-udp:127.0.0.1:58545, uri:sip:127.0.0.1:53992.
+06:23:43.363 [Information] SIP: SIP out INVITE udp:127.0.0.1:48035 call f199ca47f88740279bb37302e83973af: c=IN IP4 127.0.0.1 | m=audio 10004 RTP/AVP 0 8 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:8 PCMA/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.363 [lib Debug] SIPClientUserAgent: Information response 180 Ringing for sip:600@127.0.0.1:58545.
+06:23:43.363 [lib Information] SIPUserAgent: Incoming call request: udp:127.0.0.1:48035&lt;-udp:127.0.0.1:58545, uri:sip:127.0.0.1:48035.
+06:23:43.363 [lib Information] SIPUserAgent: Call attempt to sip:600@127.0.0.1:58545 received a ringing response INVITE 180 Ringing.
+06:23:43.363 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:43.363 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:43.363 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:57596 started.
+06:23:43.363 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10004 and control destination 127.0.0.1:10005.
+06:23:43.364 [Information] SIP: Leg sip:101[87c5ff43a0]: first RTP from 127.0.0.1:57596
+06:23:43.364 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:127.0.0.1:48035.
+06:23:43.364 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:48035 received a trying response INVITE 100 Trying.
+06:23:43.364 [Information] SIP: SIP in 200 udp:127.0.0.1:48035 call f199ca47f88740279bb37302e83973af contact sip:127.0.0.1:48035: c=IN IP4 127.0.0.1 | m=audio 57596 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.364 [Information] SIP: SIP out ACK udp:127.0.0.1:48035 call f199ca47f88740279bb37302e83973af
+06:23:43.364 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:48035.
+06:23:43.364 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:57596 and control destination 127.0.0.1:57597.
+06:23:43.364 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:48035 was answered.
+06:23:43.364 [Information] SIP: Leg sip:101[87c5ff43a0] answered: local 127.0.0.1:10004 → remote 127.0.0.1:57596, codec PCMU
+06:23:43.365 [lib Debug] SIPClientUserAgent: Cancelling forwarded call leg, sending CANCEL to sip:127.0.0.1:53992.
+06:23:43.365 [Information] SIP: SIP out CANCEL udp:127.0.0.1:53992 call 67cfcda015e34818a244296a2775e142 reason: (none)
+06:23:43.365 [lib Warning] SIPUserAgent: Call attempt to sip:127.0.0.1:53992 failed with Call cancelled by user..
+06:23:43.365 [Information] SIP: Leg sip:100[ef2810a94c] ended (Call cancelled by user.): received 0 RTP packets, sent 0 frames, 0 send errors
+06:23:43.365 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10002, Control receiver on port 10003. Reason: Call cancelled by user..
+06:23:43.366 [Information] SIP: Leg sip:100[ef2810a94c]: media closed (Call cancelled by user.)
+06:23:43.366 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:60402 and control destination 127.0.0.1:60403.
+06:23:43.366 [Information] SIP: Leg sip:102[e430d45213] answered: local 127.0.0.1:10000 → remote 127.0.0.1:60402, codec PCMU
+06:23:43.366 [Information] Calls: Call 0dc44ec25314: connected sip:102[e430d45213] ⇄ sip:101[87c5ff43a0]
+06:23:43.383 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1405773145 remote RTP endpoint 127.0.0.1:57596.
+06:23:43.383 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1590455829 remote RTP endpoint 127.0.0.1:10004.
+06:23:43.415 [Information] SIP: SIP out 200 udp:127.0.0.1:52322 call d253f62593594057b7db696f9713108d contact sip:127.0.0.1:58545: c=IN IP4 127.0.0.1 | m=audio 10000 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.415 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:600@127.0.0.1:58545.
+06:23:43.416 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10000 and control destination 127.0.0.1:10001.
+06:23:43.416 [Information] SIP: SIP in ACK udp:127.0.0.1:52322 call d253f62593594057b7db696f9713108d
+06:23:43.416 [lib Information] SIPUserAgent: Call attempt to sip:600@127.0.0.1:58545 was answered.
+06:23:43.416 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 773052154 remote RTP endpoint 127.0.0.1:60402.
+06:23:43.416 [Information] SIP: Leg sip:102[e430d45213]: first RTP from 127.0.0.1:60402
+06:23:43.423 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1414854525 remote RTP endpoint 127.0.0.1:10000.
+06:23:43.716 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:10001.
+06:23:43.716 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 60402, Control receiver on port 60403. Reason: call hungup.
+06:23:43.716 [lib Debug] RTPSession: RTCP BYE received for SSRC 773052154, reason call hungup.
+06:23:43.717 [Information] SIP: SIP in BYE udp:127.0.0.1:52322 call d253f62593594057b7db696f9713108d reason: (none)
+06:23:43.717 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:58545 SIP/2.0.
+06:23:43.717 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:60403.
+06:23:43.717 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10000, Control receiver on port 10001. Reason: normal.
+06:23:43.717 [Information] SIP: Leg sip:102[e430d45213]: media closed (normal)
+06:23:43.717 [Information] SIP: Leg sip:102[e430d45213] ended (hangup): received 16 RTP packets, sent 17 frames, 0 send errors
+06:23:43.717 [Information] Calls: Call 0dc44ec25314: bridge ended (sip:102[e430d45213]: hangup; sip:101[87c5ff43a0]: up)
+06:23:43.717 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:57597.
+06:23:43.717 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10004, Control receiver on port 10005. Reason: call hungup.
+06:23:43.717 [lib Debug] RTPSession: RTCP BYE received for SSRC 1590455829, reason call hungup.
+06:23:43.717 [Information] SIP: Leg sip:101[87c5ff43a0]: media closed (call hungup)
+06:23:43.717 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:58545.
+06:23:43.717 [Information] SIP: Leg sip:101[87c5ff43a0] ended (hangup): received 18 RTP packets, sent 17 frames, 0 send errors
+06:23:43.718 [Information] SIP: SIP out BYE udp:127.0.0.1:48035 call f199ca47f88740279bb37302e83973af reason: (none)
+06:23:43.718 [lib Debug] MediaStream: Sending key audio RTCP packet size 96 to 127.0.0.1:10005.
+06:23:43.718 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 57596, Control receiver on port 57597. Reason: call hungup.
+06:23:43.718 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:48035 SIP/2.0.
+06:23:43.718 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:101@127.0.0.1:58545.
+06:23:43.718 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:58545.
+06:23:43.718 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:102@127.0.0.1:58545.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="f40848f3-aa7f-48d9-8115-db3fd38431a6" testId="ff6fea4a-1d21-3364-5425-f4c65ba55d78" testName="AfifPbx.Tests.TelegramTests.Keeps_messages_while_offline_and_sends_them_later" computerName="runnervmee2he" duration="00:00:00.1058342" startTime="2026-12-25T06:23:48.5146826+00:00" endTime="2026-12-25T06:23:48.5146830+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f40848f3-aa7f-48d9-8115-db3fd38431a6" />
+    <UnitTestResult executionId="89014c72-16b5-4f18-9ebb-d76e94309074" testId="6f7ec7ed-f9aa-d6a4-ea97-49bbab0c7368" testName="AfifPbx.Tests.CallTests.Incoming_gsm_call_rings_the_inbound_destination" computerName="runnervmee2he" duration="00:00:00.6424818" startTime="2026-12-25T06:23:40.5793171+00:00" endTime="2026-12-25T06:23:40.5793174+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="89014c72-16b5-4f18-9ebb-d76e94309074">
+      <Output>
+        <StdOut>06:23:39.963 [Information] SIP: SIP server listening on 127.0.0.1:58910
+06:23:39.963 [Information] SIP: Secure network SIP 58910 → 127.0.0.1:54260
+06:23:39.964 [Debug] GSM: AT &gt; AT
+06:23:39.964 [Debug] GSM: AT &lt; OK
+06:23:39.964 [Debug] GSM: AT &gt; ATZ
+06:23:39.964 [Debug] GSM: AT &lt; OK
+06:23:39.964 [Debug] GSM: AT &gt; ATE0
+06:23:39.964 [Debug] GSM: AT &lt; OK
+06:23:39.964 [Debug] GSM: AT &gt; AT+CMEE=0
+06:23:39.964 [Debug] GSM: AT &lt; OK
+06:23:39.964 [Debug] GSM: AT &gt; AT+CGMI
+06:23:39.964 [Debug] GSM: AT &lt; huawei
+06:23:39.964 [Debug] GSM: AT &lt; OK
+06:23:39.964 [Debug] GSM: AT &gt; AT+CGMM
+06:23:39.964 [Debug] GSM: AT &lt; E303
+06:23:39.964 [Debug] GSM: AT &lt; OK
+06:23:39.964 [Debug] GSM: AT &gt; AT+CGMR
+06:23:39.964 [Debug] GSM: AT &lt; 21.157.00.00.00
+06:23:39.964 [Debug] GSM: AT &lt; OK
+06:23:39.964 [Debug] GSM: AT &gt; AT+CGSN
+06:23:39.964 [Debug] GSM: AT &lt; 861234567890123
+06:23:39.964 [Debug] GSM: AT &lt; OK
+06:23:39.964 [Debug] GSM: AT &gt; AT+CPIN?
+06:23:39.964 [Debug] GSM: AT &lt; +CPIN: READY
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CIMI
+06:23:39.965 [Debug] GSM: AT &lt; 416011234567890
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT^CVOICE?
+06:23:39.965 [Debug] GSM: AT &lt; ^CVOICE:0,8000,16,20
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT^DDSETEX=0
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CHUP
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Information] GSM: GSM startup call cleanup: OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+COPS=3,0
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CREG=2
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CLIP=1
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CCWA=0
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CSSN=1,1
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CMGF=0
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CPMS="SM","SM","SM"
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CNMI=2,1,0,2,0
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CNUM
+06:23:39.965 [Debug] GSM: AT &lt; +CNUM: "","+962790000000",145
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CSQ
+06:23:39.965 [Debug] GSM: AT &lt; +CSQ: 21,99
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CREG?
+06:23:39.965 [Debug] GSM: AT &lt; +CREG: 2,1,"1A2B","3C4D"
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+COPS?
+06:23:39.965 [Debug] GSM: AT &lt; +COPS: 0,0,"Zain JO",2
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CMGL=4
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Debug] GSM: AT &gt; AT+CMGL=4
+06:23:39.965 [Debug] GSM: AT &lt; OK
+06:23:39.965 [Information] GSM: GSM dongle ready: huawei E303 on FAKE-AT/FAKE-AUDIO
+06:23:40.071 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:58910, callback period 115s.
+06:23:40.071 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:58910.
+06:23:40.071 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:58910 at udp:127.0.0.1:58910 for sip:100@127.0.0.1:58910.
+06:23:40.072 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:58910.
+06:23:40.073 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:44554)
+06:23:40.073 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:58910.
+06:23:40.073 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:58910 in 114s.
+06:23:40.073 [Debug] GSM: AT &lt; RING
+06:23:40.073 [Debug] GSM: AT &lt; +CLIP: "0791112233",129,,,,0
+06:23:40.074 [Information] GSM: Incoming GSM call from 0791112233
+06:23:40.075 [Information] Calls: Call 78b8aadef02f: gsm:0791112233[86555981f7] → ext:100
+06:23:40.075 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10000 started.
+06:23:40.075 [lib Debug] SIPUserAgent: Setting ring timeout of 8s.
+06:23:40.075 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:127.0.0.1:44554.
+06:23:40.075 [Information] SIP: SIP out INVITE udp:127.0.0.1:44554 call c8ca45c4574045c482443a0c507de877: c=IN IP4 127.0.0.1 | m=audio 10000 RTP/AVP 0 8 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:8 PCMA/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:40.075 [lib Information] SIPUserAgent: Incoming call request: udp:127.0.0.1:44554&lt;-udp:127.0.0.1:58910, uri:sip:127.0.0.1:44554.
+06:23:40.075 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:40.075 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:40.076 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:50224 started.
+06:23:40.076 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:127.0.0.1:44554.
+06:23:40.076 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:44554 received a trying response INVITE 100 Trying.
+06:23:40.076 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10000 and control destination 127.0.0.1:10001.
+06:23:40.076 [Information] SIP: Leg sip:100[c4309eeac4]: first RTP from 127.0.0.1:50224
+06:23:40.126 [Information] SIP: SIP in 200 udp:127.0.0.1:44554 call c8ca45c4574045c482443a0c507de877 contact sip:127.0.0.1:44554: c=IN IP4 127.0.0.1 | m=audio 50224 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:40.126 [Information] SIP: SIP out ACK udp:127.0.0.1:44554 call c8ca45c4574045c482443a0c507de877
+06:23:40.126 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:44554.
+06:23:40.126 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:50224 and control destination 127.0.0.1:50225.
+06:23:40.126 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:44554 was answered.
+06:23:40.126 [Information] SIP: Leg sip:100[c4309eeac4] answered: local 127.0.0.1:10000 → remote 127.0.0.1:50224, codec PCMU
+06:23:40.127 [Debug] GSM: AT &gt; ATA
+06:23:40.128 [Debug] GSM: AT &lt; OK
+06:23:40.129 [Debug] GSM: AT &gt; AT^DDSETEX=2
+06:23:40.130 [Debug] GSM: AT &lt; OK
+06:23:40.130 [Information] GSM: GSM voice path enabled (DDSETEX=2)
+06:23:40.130 [Information] Calls: Call 78b8aadef02f: connected gsm:0791112233[86555981f7] ⇄ sip:100[c4309eeac4]
+06:23:40.137 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 101312711 remote RTP endpoint 127.0.0.1:50224.
+06:23:40.138 [Information] GSM: GSM audio TX started
+06:23:40.138 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1179926803 remote RTP endpoint 127.0.0.1:10000.
+06:23:40.138 [Information] GSM: GSM audio RX started
+06:23:40.475 [Debug] GSM: AT &lt; ^CEND:1,10,104,16
+06:23:40.475 [Information] GSM: GSM call ended from state active: normal (raw: ^CEND:1,10,104,16)
+06:23:40.476 [Information] Calls: Call 78b8aadef02f: bridge ended (gsm:0791112233[86555981f7]: normal; sip:100[c4309eeac4]: up)
+06:23:40.476 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:50225.
+06:23:40.476 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10000, Control receiver on port 10001. Reason: call hungup.
+06:23:40.476 [lib Debug] RTPSession: RTCP BYE received for SSRC 1179926803, reason call hungup.
+06:23:40.476 [Information] SIP: Leg sip:100[c4309eeac4]: media closed (call hungup)
+06:23:40.476 [Information] SIP: Leg sip:100[c4309eeac4] ended (hangup): received 21 RTP packets, sent 17 frames, 0 send errors
+06:23:40.477 [Information] SIP: SIP out BYE udp:127.0.0.1:44554 call c8ca45c4574045c482443a0c507de877 reason: (none)
+06:23:40.477 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:44554 SIP/2.0.
+06:23:40.477 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:10001.
+06:23:40.477 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 50224, Control receiver on port 50225. Reason: normal.
+06:23:40.477 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:44554.
+06:23:40.495 [lib Debug] MediaStream: RTP packet for audio not sent, the RTP session is closed.
+06:23:40.576 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:58910.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="ed63cc43-cd1e-4edf-8606-4bfd774f5094" testId="573a5958-c662-18b6-0f9a-bc0a3e5f0837" testName="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot; 962797145155&quot;, expected: &quot;+962797145155&quot;)" computerName="runnervmee2he" duration="00:00:00.0000230" startTime="2026-12-25T06:23:25.6006586+00:00" endTime="2026-12-25T06:23:25.6006601+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ed63cc43-cd1e-4edf-8606-4bfd774f5094" />
+    <UnitTestResult executionId="ef3ef44e-a80f-4adc-8247-0cbc0038a886" testId="280f5a58-62cc-9a9c-05e1-20f2d532fe2d" testName="AfifPbx.Tests.TailscaleTests.Old_bridge_token_is_kept_for_the_domain" computerName="runnervmee2he" duration="00:00:00.0007726" startTime="2026-12-25T06:23:47.5513504+00:00" endTime="2026-12-25T06:23:47.5513507+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ef3ef44e-a80f-4adc-8247-0cbc0038a886" />
+    <UnitTestResult executionId="14069dcd-97b5-40d8-be47-6fdbdb4d5d13" testId="eaa469e2-9ccc-73b1-108d-99e35888d13e" testName="AfifPbx.Tests.CallTests.Pbx_calls_a_phone_on_the_secure_network_with_audio_both_ways" computerName="runnervmee2he" duration="00:00:00.7524265" startTime="2026-12-25T06:23:44.4737036+00:00" endTime="2026-12-25T06:23:44.4737039+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="14069dcd-97b5-40d8-be47-6fdbdb4d5d13">
+      <Output>
+        <StdOut>06:23:43.752 [Information] SIP: SIP server listening on 127.0.0.1:37400
+06:23:43.752 [Information] SIP: Secure network SIP 37400 → 127.0.0.1:35402
+06:23:43.755 [Information] Tailscale: Secure network engine started (pid 14356)
+06:23:43.761 [Information] Tailscale: Secure network: relaying 51 UDP ports on 127.0.0.2 (0 failed)
+06:23:43.762 [Information] Tailscale: Secure network: afif-net ready (control 127.0.0.1:39371, afif-pbx)
+06:23:43.861 [Information] Tailscale: Secure network address: 127.0.0.2
+secure network: Connected 127.0.0.2
+06:23:43.864 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.2:37400, callback period 115s.
+06:23:43.864 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.2:37400.
+06:23:43.864 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.2:37400 at udp:127.0.0.2:37400 for sip:100@127.0.0.2:37400.
+06:23:43.865 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.2:37400.
+06:23:43.865 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:57469)
+06:23:43.865 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.2:37400.
+06:23:43.865 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.2:37400 in 115s.
+06:23:43.865 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:101@127.0.0.1:37400, callback period 115s.
+06:23:43.865 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:101@127.0.0.1:37400.
+06:23:43.865 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:37400 at udp:127.0.0.1:37400 for sip:101@127.0.0.1:37400.
+06:23:43.866 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:101@127.0.0.1:37400.
+06:23:43.866 [Information] SIP: Extension 101 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:34916)
+06:23:43.866 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:101@127.0.0.1:37400.
+06:23:43.866 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:101@127.0.0.1:37400 in 114s.
+06:23:43.866 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:43882 started.
+06:23:43.866 [lib Debug] SIPClientUserAgent: SIPClientUserAgent attempting to resolve 127.0.0.1:37400.
+06:23:43.866 [lib Debug] SIPClientUserAgent: SIPClientUserAgent resolved 127.0.0.1:37400 to udp:127.0.0.1:37400 in 0.01ms.
+06:23:43.867 [lib Debug] SIPUserAgent: Setting ring timeout of 20s.
+06:23:43.867 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:100@127.0.0.1:37400.
+06:23:43.867 [Information] SIP: SIP in INVITE udp:127.0.0.1:34916 call 7bbb5699c9f24106a0c68dbc028f6f04: c=IN IP4 127.0.0.1 | m=audio 43882 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.867 [Information] SIP: SIP out 401 udp:127.0.0.1:34916 call 7bbb5699c9f24106a0c68dbc028f6f04 contact (none): Unauthorised
+06:23:43.867 [lib Debug] SIPClientUserAgent: Response 401 Unauthorised for sip:100@127.0.0.1:37400.
+06:23:43.867 [Information] SIP: SIP in ACK udp:127.0.0.1:34916 call 7bbb5699c9f24106a0c68dbc028f6f04
+06:23:43.867 [Information] SIP: SIP in INVITE udp:127.0.0.1:34916 call 7bbb5699c9f24106a0c68dbc028f6f04: c=IN IP4 127.0.0.1 | m=audio 43882 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.867 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:43.867 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:43.868 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10000 started.
+06:23:43.868 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:100@127.0.0.1:37400.
+06:23:43.868 [lib Information] SIPUserAgent: Call attempt to sip:100@127.0.0.1:37400 received a trying response INVITE 100 Trying.
+06:23:43.868 [Information] SIP: Call from 101 to 100
+06:23:43.868 [Information] Calls: Call 93402f22cf16: sip:101[ccc4a02e7e] → ext:100
+06:23:43.868 [lib Debug] SIPServerUserAgent: UAS call ignoring progress response with status of Ringing(180) as already in Proceeding.
+06:23:43.868 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:21400 started.
+06:23:43.868 [lib Debug] SIPUserAgent: Setting ring timeout of 8s.
+06:23:43.868 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:127.0.0.1:54649.
+06:23:43.868 [Information] SIP: SIP out INVITE udp:127.0.0.1:57469 call 8df1da2283014885a2069be21773828d: c=IN IP4 127.0.0.2 | m=audio 21400 RTP/AVP 0 8 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:8 PCMA/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.868 [lib Information] SIPUserAgent: Incoming call request: udp:127.0.0.1:54649&lt;-udp:127.0.0.2:37400, uri:sip:127.0.0.1:54649.
+06:23:43.868 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:43.868 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:43.868 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:36194 started.
+06:23:43.869 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.2:21400 and control destination 127.0.0.2:21401.
+06:23:43.869 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:127.0.0.1:54649.
+06:23:43.869 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:54649 received a trying response INVITE 100 Trying.
+06:23:43.869 [Information] SIP: Leg sip:100[72611b52b4]: first RTP from 127.0.0.1:37075
+06:23:43.918 [Information] SIP: SIP out 180 udp:127.0.0.1:34916 call 7bbb5699c9f24106a0c68dbc028f6f04 contact sip:127.0.0.1:37400: Ringing
+06:23:43.918 [lib Debug] SIPClientUserAgent: Information response 180 Ringing for sip:100@127.0.0.1:37400.
+06:23:43.918 [lib Information] SIPUserAgent: Call attempt to sip:100@127.0.0.1:37400 received a ringing response INVITE 180 Ringing.
+06:23:43.919 [Information] SIP: SIP in 200 udp:127.0.0.1:57469 call 8df1da2283014885a2069be21773828d contact sip:127.0.0.1:54649: c=IN IP4 127.0.0.1 | m=audio 36194 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.919 [Information] SIP: SIP out ACK udp:127.0.0.1:57469 call 8df1da2283014885a2069be21773828d
+06:23:43.919 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:54649.
+06:23:43.919 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:36194 and control destination 127.0.0.1:36195.
+06:23:43.919 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:54649 was answered.
+06:23:43.919 [Information] SIP: Leg sip:100[72611b52b4] answered: local 127.0.0.1:21400 → remote 127.0.0.1:36194, codec PCMU
+06:23:43.919 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:43882 and control destination 127.0.0.1:43883.
+06:23:43.919 [Information] SIP: Leg sip:101[ccc4a02e7e] answered: local 127.0.0.1:10000 → remote 127.0.0.1:43882, codec PCMU
+06:23:43.919 [Information] Calls: Call 93402f22cf16: connected sip:101[ccc4a02e7e] ⇄ sip:100[72611b52b4]
+06:23:43.922 [lib Warning] MediaStream: RTP packet with SSRC 248488778 received from unrecognised end point 127.0.0.1:21400.
+06:23:43.928 [lib Debug] MediaStream: audio end point switched for RTP ssrc 715206091 from 127.0.0.1:36194 to 127.0.0.1:37075.
+06:23:43.928 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 715206091 remote RTP endpoint 127.0.0.1:37075.
+06:23:43.942 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 248488778 remote RTP endpoint 127.0.0.2:21400.
+06:23:43.968 [Information] SIP: SIP out 200 udp:127.0.0.1:34916 call 7bbb5699c9f24106a0c68dbc028f6f04 contact sip:127.0.0.1:37400: c=IN IP4 127.0.0.1 | m=audio 10000 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:43.968 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:100@127.0.0.1:37400.
+06:23:43.968 [Information] SIP: SIP in ACK udp:127.0.0.1:34916 call 7bbb5699c9f24106a0c68dbc028f6f04
+06:23:43.968 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10000 and control destination 127.0.0.1:10001.
+06:23:43.968 [lib Information] SIPUserAgent: Call attempt to sip:100@127.0.0.1:37400 was answered.
+06:23:43.969 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1124376052 remote RTP endpoint 127.0.0.1:43882.
+06:23:43.969 [Information] SIP: Leg sip:101[ccc4a02e7e]: first RTP from 127.0.0.1:43882
+INVITE sip:127.0.0.1:54649 SIP/2.0&#xD;
+Via: SIP/2.0/UDP 127.0.0.2:37400;branch=z9hG4bK9db4a8082fd241f785091b81525ff2df;received=127.0.0.2;rport=37400&#xD;
+To: &lt;sip:127.0.0.1:54649&gt;;tag=WUDQQQWDXS&#xD;
+From: "Office" &lt;sip:101@127.0.0.2&gt;;tag=LIUZFCBRMP&#xD;
+Call-ID: 8df1da2283014885a2069be21773828d&#xD;
+CSeq: 1 INVITE&#xD;
+Contact: &lt;sip:Anonymous@127.0.0.2:37400&gt;&#xD;
+Max-Forwards: 70&#xD;
+User-Agent: sipsorcery_v10.0.17.0&#xD;
+Supported: replaces, norefersub, 100rel&#xD;
+Content-Length: 290&#xD;
+Content-Type: application/sdp&#xD;
+&#xD;
+v=0&#xD;
+o=- 1713526518 0 IN IP4 127.0.0.1&#xD;
+s=sipsorcery&#xD;
+c=IN IP4 127.0.0.2&#xD;
+t=0 0&#xD;
+m=audio 21400 RTP/AVP 0 8 101&#xD;
+a=mid:0&#xD;
+a=rtpmap:0 PCMU/8000&#xD;
+a=rtpmap:8 PCMA/8000&#xD;
+a=rtpmap:101 telephone-event/8000&#xD;
+a=fmtp:101 0-16&#xD;
+a=sendrecv&#xD;
+a=ssrc:248488778 cname:d13387f1-8e74-4d68-b71a-e1ec265844bc&#xD;
+
+06:23:43.981 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1794679451 remote RTP endpoint 127.0.0.1:10000.
+06:23:44.369 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:10001.
+06:23:44.369 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 43882, Control receiver on port 43883. Reason: call hungup.
+06:23:44.369 [lib Debug] RTPSession: RTCP BYE received for SSRC 1124376052, reason call hungup.
+06:23:44.369 [Information] SIP: SIP in BYE udp:127.0.0.1:34916 call 7bbb5699c9f24106a0c68dbc028f6f04 reason: (none)
+06:23:44.370 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:37400 SIP/2.0.
+06:23:44.370 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:43883.
+06:23:44.370 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10000, Control receiver on port 10001. Reason: normal.
+06:23:44.370 [Information] SIP: Leg sip:101[ccc4a02e7e]: media closed (normal)
+06:23:44.370 [Information] SIP: Leg sip:101[ccc4a02e7e] ended (hangup): received 21 RTP packets, sent 23 frames, 0 send errors
+06:23:44.370 [Information] Calls: Call 93402f22cf16: bridge ended (sip:101[ccc4a02e7e]: hangup; sip:100[72611b52b4]: up)
+06:23:44.370 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:37400.
+06:23:44.370 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:37076.
+06:23:44.370 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 21400, Control receiver on port 21401. Reason: call hungup.
+06:23:44.370 [Information] SIP: Leg sip:100[72611b52b4]: media closed (call hungup)
+06:23:44.370 [Information] SIP: Leg sip:100[72611b52b4] ended (hangup): received 26 RTP packets, sent 23 frames, 0 send errors
+06:23:44.370 [Information] SIP: SIP out BYE udp:127.0.0.1:57469 call 8df1da2283014885a2069be21773828d reason: (none)
+06:23:44.370 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:54649 SIP/2.0.
+06:23:44.370 [lib Debug] MediaStream: Sending key audio RTCP packet size 116 to 127.0.0.2:21401.
+06:23:44.370 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 36194, Control receiver on port 36195. Reason: normal.
+06:23:44.371 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:54649.
+06:23:44.389 [lib Debug] MediaStream: RTP packet for audio not sent, the RTP session is closed.
+06:23:44.470 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:101@127.0.0.1:37400.
+06:23:44.470 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.2:37400.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="fd3615df-8262-4c1b-8714-632562064e9b" testId="610a92ab-0f99-2174-9a47-dbf50d724dfd" testName="AfifPbx.Tests.CallTests.Incoming_sms_reaches_the_phone_and_its_reply_goes_out_on_the_sim" computerName="runnervmee2he" duration="00:00:00.7462915" startTime="2026-12-25T06:23:45.2206168+00:00" endTime="2026-12-25T06:23:45.2206170+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fd3615df-8262-4c1b-8714-632562064e9b">
+      <Output>
+        <StdOut>06:23:44.501 [Information] SIP: SIP server listening on 127.0.0.1:58241
+06:23:44.502 [Information] SIP: Secure network SIP 58241 → 127.0.0.1:37697
+06:23:44.502 [Debug] GSM: AT &gt; AT
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; ATZ
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; ATE0
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CMEE=0
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CGMI
+06:23:44.503 [Debug] GSM: AT &lt; huawei
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CGMM
+06:23:44.503 [Debug] GSM: AT &lt; E303
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CGMR
+06:23:44.503 [Debug] GSM: AT &lt; 21.157.00.00.00
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CGSN
+06:23:44.503 [Debug] GSM: AT &lt; 861234567890123
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CPIN?
+06:23:44.503 [Debug] GSM: AT &lt; +CPIN: READY
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CIMI
+06:23:44.503 [Debug] GSM: AT &lt; 416011234567890
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT^CVOICE?
+06:23:44.503 [Debug] GSM: AT &lt; ^CVOICE:0,8000,16,20
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT^DDSETEX=0
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CHUP
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Information] GSM: GSM startup call cleanup: OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+COPS=3,0
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CREG=2
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CLIP=1
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CCWA=0
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CSSN=1,1
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CMGF=0
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CPMS="SM","SM","SM"
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CNMI=2,1,0,2,0
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CNUM
+06:23:44.503 [Debug] GSM: AT &lt; +CNUM: "","+962790000000",145
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CSQ
+06:23:44.503 [Debug] GSM: AT &lt; +CSQ: 21,99
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CREG?
+06:23:44.503 [Debug] GSM: AT &lt; +CREG: 2,1,"1A2B","3C4D"
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+COPS?
+06:23:44.503 [Debug] GSM: AT &lt; +COPS: 0,0,"Zain JO",2
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CMGL=4
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Debug] GSM: AT &gt; AT+CMGL=4
+06:23:44.503 [Debug] GSM: AT &lt; OK
+06:23:44.503 [Information] GSM: GSM dongle ready: huawei E303 on FAKE-AT/FAKE-AUDIO
+06:23:44.605 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:58241, callback period 115s.
+06:23:44.605 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:58241.
+06:23:44.605 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:58241 at udp:127.0.0.1:58241 for sip:100@127.0.0.1:58241.
+06:23:44.606 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:58241.
+06:23:44.606 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:44333)
+06:23:44.606 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:58241.
+06:23:44.606 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:58241 in 114s.
+06:23:44.606 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:101@127.0.0.1:58241, callback period 115s.
+06:23:44.606 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:101@127.0.0.1:58241.
+06:23:44.606 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:58241 at udp:127.0.0.1:58241 for sip:101@127.0.0.1:58241.
+06:23:44.607 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:101@127.0.0.1:58241.
+06:23:44.607 [Information] SIP: Extension 101 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:52397)
+06:23:44.607 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:101@127.0.0.1:58241.
+06:23:44.607 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:101@127.0.0.1:58241 in 114s.
+06:23:44.607 [Debug] GSM: AT &lt; +CMTI: "SM",3
+06:23:44.607 [Debug] GSM: AT &gt; AT+CMGR=3
+06:23:44.607 [Debug] GSM: AT &lt; +CMGR: 0,,24
+06:23:44.607 [Debug] GSM: AT &lt; 00040C916972191122330008621070210000001406450631062D0628062700200041004600490046
+06:23:44.607 [Debug] GSM: AT &lt; OK
+06:23:44.610 [Debug] GSM: AT &gt; AT+CMGD=3
+06:23:44.610 [Debug] GSM: AT &lt; OK
+06:23:45.211 [lib Debug] SIPNonInviteClientUserAgent: Server response 401 Unauthorised received for MESSAGE to sip:+962791112233@127.0.0.1:58241.
+06:23:45.211 [Information] SIP: SMS from 100 to +962791112233 (13 characters)
+06:23:45.214 [Debug] GSM: AT &gt; AT+CMGF=0
+06:23:45.214 [Debug] GSM: AT &lt; OK
+06:23:45.214 [Debug] GSM: AT &gt; AT+CMGS=39
+06:23:45.214 [Debug] GSM: AT &gt; 0001000C9169721911223300081A0623064706440627064B060C0020062A06450627064500202713\x1a
+06:23:45.214 [Debug] GSM: AT &lt; +CMGS: 7
+06:23:45.214 [Debug] GSM: AT &lt; OK
+06:23:45.216 [lib Debug] SIPNonInviteClientUserAgent: Server response Ok Ok received for authenticated MESSAGE to sip:+962791112233@127.0.0.1:58241.
+06:23:45.217 [lib Debug] SIPNonInviteClientUserAgent: Server response 401 Unauthorised received for MESSAGE to sip:+962791112233@127.0.0.1:58241.
+06:23:45.217 [lib Debug] SIPNonInviteClientUserAgent: Server response Ok Ok received for authenticated MESSAGE to sip:+962791112233@127.0.0.1:58241.
+06:23:45.218 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:101@127.0.0.1:58241.
+06:23:45.218 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:58241.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="8b9fab0b-cd10-4e28-93ba-edf0efe8f9f3" testId="b07f2ee5-34c5-c5d1-d921-f7c4666f22de" testName="AfifPbx.Tests.SmsPduTests.Decodes_multipart_headers" computerName="runnervmee2he" duration="00:00:00.0274626" startTime="2026-12-25T06:23:25.6502959+00:00" endTime="2026-12-25T06:23:25.6502961+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8b9fab0b-cd10-4e28-93ba-edf0efe8f9f3" />
+    <UnitTestResult executionId="c591f934-eb16-4ce1-a841-39ef3b41acf9" testId="07b10915-d6ed-7184-26ab-8c88b9418fd7" testName="AfifPbx.Tests.CallTests.Unavailable_extension_goes_to_voicemail" computerName="runnervmee2he" duration="00:00:06.2004374" startTime="2026-12-25T06:23:35.5554447+00:00" endTime="2026-12-25T06:23:35.5554449+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c591f934-eb16-4ce1-a841-39ef3b41acf9">
+      <Output>
+        <StdOut>06:23:29.393 [Information] SIP: SIP server listening on 127.0.0.1:34628
+06:23:29.394 [Information] SIP: Secure network SIP 34628 → 127.0.0.1:41204
+06:23:29.395 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:34628, callback period 115s.
+06:23:29.395 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:34628.
+06:23:29.395 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:34628 at udp:127.0.0.1:34628 for sip:100@127.0.0.1:34628.
+06:23:29.396 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:34628.
+06:23:29.397 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:36129)
+06:23:29.397 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:34628.
+06:23:29.397 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:34628 in 114s.
+06:23:29.398 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:49124 started.
+06:23:29.398 [lib Debug] SIPClientUserAgent: SIPClientUserAgent attempting to resolve 127.0.0.1:34628.
+06:23:29.398 [lib Debug] SIPClientUserAgent: SIPClientUserAgent resolved 127.0.0.1:34628 to udp:127.0.0.1:34628 in 0.01ms.
+06:23:29.398 [lib Debug] SIPUserAgent: Setting ring timeout of 20s.
+06:23:29.398 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:102@127.0.0.1:34628.
+06:23:29.399 [Information] SIP: SIP in INVITE udp:127.0.0.1:36129 call c47a5a469f3b452dafe0c3dad189a086: c=IN IP4 127.0.0.1 | m=audio 49124 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:29.399 [Information] SIP: SIP out 401 udp:127.0.0.1:36129 call c47a5a469f3b452dafe0c3dad189a086 contact (none): Unauthorised
+06:23:29.399 [lib Debug] SIPClientUserAgent: Response 401 Unauthorised for sip:102@127.0.0.1:34628.
+06:23:29.399 [Information] SIP: SIP in ACK udp:127.0.0.1:36129 call c47a5a469f3b452dafe0c3dad189a086
+06:23:29.400 [Information] SIP: SIP in INVITE udp:127.0.0.1:36129 call c47a5a469f3b452dafe0c3dad189a086: c=IN IP4 127.0.0.1 | m=audio 49124 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:29.400 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:29.400 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:29.400 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10000 started.
+06:23:29.400 [Information] SIP: Call from 100 to 102
+06:23:29.400 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:102@127.0.0.1:34628.
+06:23:29.400 [lib Information] SIPUserAgent: Call attempt to sip:102@127.0.0.1:34628 received a trying response INVITE 100 Trying.
+06:23:29.400 [Information] Calls: Call ac9d508ef4df: sip:100[674f23b26c] → ext:102
+06:23:29.400 [lib Debug] SIPServerUserAgent: UAS call ignoring progress response with status of Ringing(180) as already in Proceeding.
+06:23:29.402 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:49124 and control destination 127.0.0.1:49125.
+06:23:29.402 [Information] SIP: Leg sip:100[674f23b26c] answered: local 127.0.0.1:10000 → remote 127.0.0.1:49124, codec PCMU
+06:23:29.450 [Information] SIP: SIP out 200 udp:127.0.0.1:36129 call c47a5a469f3b452dafe0c3dad189a086 contact sip:127.0.0.1:34628: c=IN IP4 127.0.0.1 | m=audio 10000 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:29.451 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:102@127.0.0.1:34628.
+06:23:29.451 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10000 and control destination 127.0.0.1:10001.
+06:23:29.451 [lib Information] SIPUserAgent: Call attempt to sip:102@127.0.0.1:34628 was answered.
+06:23:29.451 [Information] SIP: SIP in ACK udp:127.0.0.1:36129 call c47a5a469f3b452dafe0c3dad189a086
+06:23:29.452 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 878244653 remote RTP endpoint 127.0.0.1:49124.
+06:23:29.452 [Information] SIP: Leg sip:100[674f23b26c]: first RTP from 127.0.0.1:49124
+06:23:29.455 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1794896274 remote RTP endpoint 127.0.0.1:10000.
+06:23:33.451 [lib Debug] MediaStream: Sending key audio RTCP packet size 100 to 127.0.0.1:49125.
+06:23:35.450 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:10001.
+06:23:35.450 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 49124, Control receiver on port 49125. Reason: call hungup.
+06:23:35.451 [lib Debug] RTPSession: RTCP BYE received for SSRC 878244653, reason call hungup.
+06:23:35.451 [Information] SIP: SIP in BYE udp:127.0.0.1:36129 call c47a5a469f3b452dafe0c3dad189a086 reason: (none)
+06:23:35.452 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:34628 SIP/2.0.
+06:23:35.452 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:49125.
+06:23:35.452 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10000, Control receiver on port 10001. Reason: normal.
+06:23:35.452 [Information] SIP: Leg sip:100[674f23b26c]: media closed (normal)
+06:23:35.452 [Information] SIP: Leg sip:100[674f23b26c] ended (hangup): received 301 RTP packets, sent 299 frames, 0 send errors
+06:23:35.452 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:34628.
+06:23:35.458 [Information] Calls: Voicemail for 102 from 100 (3s)
+06:23:35.553 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:34628.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="e434aad8-c3f5-4fe7-a52e-a2b3f480feee" testId="76f0a048-5b17-7537-ea94-445075f3d6be" testName="AfifPbx.Tests.SmsPduTests.Splits_long_arabic_into_parts" computerName="runnervmee2he" duration="00:00:00.0168351" startTime="2026-12-25T06:23:25.6594696+00:00" endTime="2026-12-25T06:23:25.6594696+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e434aad8-c3f5-4fe7-a52e-a2b3f480feee" />
+    <UnitTestResult executionId="7638a96f-9a20-4bf9-a4aa-9ae11c86ac4d" testId="4c605078-45a2-0e73-24af-dc24eae27d12" testName="AfifPbx.Tests.MediaTests.Wav_round_trip_and_resample" computerName="runnervmee2he" duration="00:00:00.0112634" startTime="2026-12-25T06:23:25.6681481+00:00" endTime="2026-12-25T06:23:25.6681483+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7638a96f-9a20-4bf9-a4aa-9ae11c86ac4d" />
+    <UnitTestResult executionId="7b9fae0c-467f-455c-a534-d0e643919cb1" testId="c4368315-8116-d85a-714f-9253ea57fdda" testName="AfifPbx.Tests.TailscaleTests.Domain_without_token_says_what_record_to_create" computerName="runnervmee2he" duration="00:00:00.1134287" startTime="2026-12-25T06:23:47.6748475+00:00" endTime="2026-12-25T06:23:47.6748479+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7b9fae0c-467f-455c-a534-d0e643919cb1" />
+    <UnitTestResult executionId="c062fc1d-ddee-4f43-875c-0d60a0304c6b" testId="e80668b4-dc98-0131-ab99-29d38a4109fb" testName="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;962797145155&quot;, expected: &quot;+962797145155&quot;)" computerName="runnervmee2he" duration="00:00:00.0000195" startTime="2026-12-25T06:23:25.6036778+00:00" endTime="2026-12-25T06:23:25.6036780+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c062fc1d-ddee-4f43-875c-0d60a0304c6b" />
+    <UnitTestResult executionId="4c799fbc-b5cc-4b67-a91b-367a8831e5eb" testId="5ef60a33-3443-fd62-bc6a-f8a6ade44602" testName="AfifPbx.Tests.TailscaleTests.Parses_tailscale_status" computerName="runnervmee2he" duration="00:00:00.0010545" startTime="2026-12-25T06:23:47.7954993+00:00" endTime="2026-12-25T06:23:47.7955006+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4c799fbc-b5cc-4b67-a91b-367a8831e5eb" />
+    <UnitTestResult executionId="ecef6cc6-cb6d-4a81-903b-c6d466c00a11" testId="c70cefcb-86ab-583a-53f8-f5a19c5ec5f1" testName="AfifPbx.Tests.MessageTextTests.Unwraps_linphone_cpim" computerName="runnervmee2he" duration="00:00:00.0051962" startTime="2026-12-25T06:23:25.6586278+00:00" endTime="2026-12-25T06:23:25.6586279+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ecef6cc6-cb6d-4a81-903b-c6d466c00a11" />
+    <UnitTestResult executionId="7f94ed38-d0e6-43a8-8a08-567d49d4c554" testId="619f5edd-9399-1e13-e727-08c1411e1956" testName="AfifPbx.Tests.WinUsbChooseTests.Classic_three_port_stick_picks_pcui_and_voice" computerName="runnervmee2he" duration="00:00:00.0011197" startTime="2026-12-25T06:23:25.6556037+00:00" endTime="2026-12-25T06:23:25.6556040+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7f94ed38-d0e6-43a8-8a08-567d49d4c554" />
+    <UnitTestResult executionId="8a0272f2-8549-444c-b8ba-a93fffccd70b" testId="04c6df6e-ed33-f378-e1eb-a439611632c1" testName="AfifPbx.Tests.CallTests.Extensions_register_and_call_each_other_with_audio_both_ways" computerName="runnervmee2he" duration="00:00:01.2725062" startTime="2026-12-25T06:23:26.8114593+00:00" endTime="2026-12-25T06:23:26.8114595+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8a0272f2-8549-444c-b8ba-a93fffccd70b">
+      <Output>
+        <StdOut>06:23:25.942 [Information] SIP: SIP server listening on 127.0.0.1:49507
+06:23:25.956 [Information] SIP: Secure network SIP 49507 → 127.0.0.1:49771
+06:23:25.977 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:49507, callback period 115s.
+06:23:25.981 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:49507.
+06:23:26.024 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:49507 at udp:127.0.0.1:49507 for sip:100@127.0.0.1:49507.
+06:23:26.096 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:49507.
+06:23:26.101 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:58939)
+06:23:26.103 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:49507.
+06:23:26.104 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:49507 in 114s.
+06:23:26.109 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:101@127.0.0.1:49507, callback period 115s.
+06:23:26.110 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:101@127.0.0.1:49507.
+06:23:26.110 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:49507 at udp:127.0.0.1:49507 for sip:101@127.0.0.1:49507.
+06:23:26.111 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:101@127.0.0.1:49507.
+06:23:26.111 [Information] SIP: Extension 101 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:57284)
+06:23:26.112 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:101@127.0.0.1:49507.
+06:23:26.112 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:101@127.0.0.1:49507 in 114s.
+06:23:26.123 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:37076 started.
+06:23:26.132 [lib Debug] SIPClientUserAgent: SIPClientUserAgent attempting to resolve 127.0.0.1:49507.
+06:23:26.132 [lib Debug] SIPClientUserAgent: SIPClientUserAgent resolved 127.0.0.1:49507 to udp:127.0.0.1:49507 in 0.05ms.
+06:23:26.143 [lib Debug] SIPUserAgent: Setting ring timeout of 20s.
+06:23:26.144 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:101@127.0.0.1:49507.
+06:23:26.149 [Information] SIP: SIP in INVITE udp:127.0.0.1:58939 call 5970c77a2f174a22810827bf9bd081d5: c=IN IP4 127.0.0.1 | m=audio 37076 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:26.150 [Information] SIP: SIP out 401 udp:127.0.0.1:58939 call 5970c77a2f174a22810827bf9bd081d5 contact (none): Unauthorised
+06:23:26.153 [lib Debug] SIPClientUserAgent: Response 401 Unauthorised for sip:101@127.0.0.1:49507.
+06:23:26.154 [Information] SIP: SIP in ACK udp:127.0.0.1:58939 call 5970c77a2f174a22810827bf9bd081d5
+06:23:26.154 [Information] SIP: SIP in INVITE udp:127.0.0.1:58939 call 5970c77a2f174a22810827bf9bd081d5: c=IN IP4 127.0.0.1 | m=audio 37076 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:26.158 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:26.160 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:26.161 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10000 started.
+06:23:26.162 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:101@127.0.0.1:49507.
+06:23:26.162 [lib Information] SIPUserAgent: Call attempt to sip:101@127.0.0.1:49507 received a trying response INVITE 100 Trying.
+06:23:26.164 [Information] SIP: Call from 100 to 101
+06:23:26.168 [Information] Calls: Call 6f2d63f178b4: sip:100[c50e4bde45] → ext:101
+06:23:26.171 [lib Debug] SIPServerUserAgent: UAS call ignoring progress response with status of Ringing(180) as already in Proceeding.
+06:23:26.174 [lib Warning] NetServices: Address already in use exception attempting to bind socket, attempt 0.
+06:23:26.175 [lib Warning] NetServices: CreateRtpSocket failed to create and bind RTP socket(s) on 127.0.0.1:0, bind attempt 1.
+06:23:26.175 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10002 started.
+06:23:26.176 [lib Debug] SIPUserAgent: Setting ring timeout of 8s.
+06:23:26.176 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:127.0.0.1:57284.
+06:23:26.177 [Information] SIP: SIP out INVITE udp:127.0.0.1:57284 call 346d0563b00b46a08ce7bcf01ae525b0: c=IN IP4 127.0.0.1 | m=audio 10002 RTP/AVP 0 8 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:8 PCMA/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:26.177 [Information] SIP: SIP out 180 udp:127.0.0.1:58939 call 5970c77a2f174a22810827bf9bd081d5 contact sip:127.0.0.1:49507: Ringing
+06:23:26.180 [lib Information] SIPUserAgent: Incoming call request: udp:127.0.0.1:57284&lt;-udp:127.0.0.1:49507, uri:sip:127.0.0.1:57284.
+06:23:26.181 [lib Debug] SIPClientUserAgent: Information response 180 Ringing for sip:101@127.0.0.1:49507.
+06:23:26.181 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:26.181 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:26.182 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:52830 started.
+06:23:26.182 [lib Information] SIPUserAgent: Call attempt to sip:101@127.0.0.1:49507 received a ringing response INVITE 180 Ringing.
+06:23:26.185 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:127.0.0.1:57284.
+06:23:26.185 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:57284 received a trying response INVITE 100 Trying.
+06:23:26.218 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10002 and control destination 127.0.0.1:10003.
+06:23:26.233 [Information] SIP: SIP in 200 udp:127.0.0.1:57284 call 346d0563b00b46a08ce7bcf01ae525b0 contact sip:127.0.0.1:57284: c=IN IP4 127.0.0.1 | m=audio 52830 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:26.233 [Information] SIP: SIP out ACK udp:127.0.0.1:57284 call 346d0563b00b46a08ce7bcf01ae525b0
+06:23:26.233 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:57284.
+06:23:26.235 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:52830 and control destination 127.0.0.1:52831.
+06:23:26.235 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:57284 was answered.
+06:23:26.235 [Information] SIP: Leg sip:101[3868c8f566] answered: local 127.0.0.1:10002 → remote 127.0.0.1:52830, codec PCMU
+06:23:26.236 [Information] SIP: Leg sip:101[3868c8f566]: first RTP from 127.0.0.1:52830
+06:23:26.237 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:37076 and control destination 127.0.0.1:37077.
+06:23:26.237 [Information] SIP: Leg sip:100[c50e4bde45] answered: local 127.0.0.1:10000 → remote 127.0.0.1:37076, codec PCMU
+06:23:26.239 [Information] Calls: Call 6f2d63f178b4: connected sip:100[c50e4bde45] ⇄ sip:101[3868c8f566]
+06:23:26.245 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1458302155 remote RTP endpoint 127.0.0.1:52830.
+06:23:26.257 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 692066105 remote RTP endpoint 127.0.0.1:10002.
+06:23:26.278 [Information] SIP: SIP out 200 udp:127.0.0.1:58939 call 5970c77a2f174a22810827bf9bd081d5 contact sip:127.0.0.1:49507: c=IN IP4 127.0.0.1 | m=audio 10000 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:26.279 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:101@127.0.0.1:49507.
+06:23:26.279 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10000 and control destination 127.0.0.1:10001.
+06:23:26.279 [lib Information] SIPUserAgent: Call attempt to sip:101@127.0.0.1:49507 was answered.
+06:23:26.280 [Information] SIP: SIP in ACK udp:127.0.0.1:58939 call 5970c77a2f174a22810827bf9bd081d5
+06:23:26.280 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1786447295 remote RTP endpoint 127.0.0.1:37076.
+06:23:26.280 [Information] SIP: Leg sip:100[c50e4bde45]: first RTP from 127.0.0.1:37076
+06:23:26.296 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1793145079 remote RTP endpoint 127.0.0.1:10000.
+06:23:26.693 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:10001.
+06:23:26.694 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 37076, Control receiver on port 37077. Reason: call hungup.
+06:23:26.696 [lib Debug] RTPSession: RTCP BYE received for SSRC 1786447295, reason call hungup.
+06:23:26.697 [Information] SIP: SIP in BYE udp:127.0.0.1:58939 call 5970c77a2f174a22810827bf9bd081d5 reason: (none)
+06:23:26.698 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:49507 SIP/2.0.
+06:23:26.699 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:37077.
+06:23:26.699 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10000, Control receiver on port 10001. Reason: normal.
+06:23:26.699 [Information] SIP: Leg sip:100[c50e4bde45]: media closed (normal)
+06:23:26.699 [Information] SIP: Leg sip:100[c50e4bde45] ended (hangup): received 21 RTP packets, sent 23 frames, 0 send errors
+06:23:26.700 [Information] Calls: Call 6f2d63f178b4: bridge ended (sip:100[c50e4bde45]: hangup; sip:101[3868c8f566]: up)
+06:23:26.700 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:52831.
+06:23:26.700 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10002, Control receiver on port 10003. Reason: call hungup.
+06:23:26.701 [lib Debug] RTPSession: RTCP BYE received for SSRC 692066105, reason call hungup.
+06:23:26.701 [Information] SIP: Leg sip:101[3868c8f566]: media closed (call hungup)
+06:23:26.701 [Information] SIP: Leg sip:101[3868c8f566] ended (hangup): received 24 RTP packets, sent 23 frames, 0 send errors
+06:23:26.702 [Information] SIP: SIP out BYE udp:127.0.0.1:57284 call 346d0563b00b46a08ce7bcf01ae525b0 reason: (none)
+06:23:26.702 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:57284 SIP/2.0.
+06:23:26.702 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:10003.
+06:23:26.702 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 52830, Control receiver on port 52831. Reason: normal.
+06:23:26.703 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:49507.
+06:23:26.703 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:57284.
+06:23:26.705 [lib Debug] MediaStream: RTP packet for audio not sent, the RTP session is closed.
+06:23:26.806 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:101@127.0.0.1:49507.
+06:23:26.807 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:49507.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="63248902-1cf2-41f8-b3ac-6b43e11bb597" testId="3aca23b1-cd80-6465-ef65-934eb749f852" testName="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;00962797145155&quot;, expected: &quot;00962797145155&quot;)" computerName="runnervmee2he" duration="00:00:00.0000102" startTime="2026-12-25T06:23:25.6440300+00:00" endTime="2026-12-25T06:23:25.6440302+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="63248902-1cf2-41f8-b3ac-6b43e11bb597" />
+    <UnitTestResult executionId="cdd17e20-1dec-4b3e-a26f-77d8d56e8fbc" testId="5624d81e-e9ac-c5fc-c70d-3839dfa13e74" testName="AfifPbx.Tests.TelegramTests.Forwards_sms_and_missed_gsm_calls_but_not_answered_or_internal_calls" computerName="runnervmee2he" duration="00:00:00.6076948" startTime="2026-12-25T06:23:48.4083959+00:00" endTime="2026-12-25T06:23:48.4083963+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cdd17e20-1dec-4b3e-a26f-77d8d56e8fbc" />
+    <UnitTestResult executionId="71197ee4-693c-4cdf-87f3-e61d613aa64f" testId="b3a85191-277f-6c27-def9-a63c6e302ebf" testName="AfifPbx.Tests.CallTests.Phone_that_requires_srtp_is_answered_with_srtp_and_hears_audio" computerName="runnervmee2he" duration="00:00:01.1091402" startTime="2026-12-25T06:23:47.4206438+00:00" endTime="2026-12-25T06:23:47.4206442+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="71197ee4-693c-4cdf-87f3-e61d613aa64f">
+      <Output>
+        <StdOut>06:23:46.353 [Information] SIP: SIP server listening on 127.0.0.1:46763
+06:23:46.354 [Information] SIP: Secure network SIP 46763 → 127.0.0.1:46208
+06:23:46.356 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:46763, callback period 115s.
+06:23:46.356 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:46763.
+06:23:46.356 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:46763 at udp:127.0.0.1:46763 for sip:100@127.0.0.1:46763.
+06:23:46.358 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:46763.
+06:23:46.358 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:42301)
+06:23:46.358 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:46763.
+06:23:46.358 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:46763 in 114s.
+06:23:46.360 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:55440 started.
+06:23:46.360 [lib Debug] SIPClientUserAgent: SIPClientUserAgent attempting to resolve 127.0.0.1:46763.
+06:23:46.360 [lib Debug] SIPClientUserAgent: SIPClientUserAgent resolved 127.0.0.1:46763 to udp:127.0.0.1:46763 in 0.01ms.
+06:23:46.364 [lib Debug] SIPUserAgent: Setting ring timeout of 20s.
+06:23:46.364 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:*43@127.0.0.1:46763.
+06:23:46.364 [Information] SIP: SIP in INVITE udp:127.0.0.1:42301 call ec0cbed98d8d4f619acf07e0e714eb2d: c=IN IP4 127.0.0.1 | m=audio 55440 RTP/SAVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:WEpOQk9LVURETFhLSkJKT0lVUlVDVU5KT05SQVFN | a=crypto:2 AES_CM_128_HMAC_SHA1_32 inline:R1dLVUFaRk1IRlZSRUdQTkZGT1FBWkhVR0RXRE1C | a=sendrecv
+06:23:46.364 [Information] SIP: SIP out 401 udp:127.0.0.1:42301 call ec0cbed98d8d4f619acf07e0e714eb2d contact (none): Unauthorised
+06:23:46.364 [lib Debug] SIPClientUserAgent: Response 401 Unauthorised for sip:*43@127.0.0.1:46763.
+06:23:46.364 [Information] SIP: SIP in ACK udp:127.0.0.1:42301 call ec0cbed98d8d4f619acf07e0e714eb2d
+06:23:46.365 [Information] SIP: SIP in INVITE udp:127.0.0.1:42301 call ec0cbed98d8d4f619acf07e0e714eb2d: c=IN IP4 127.0.0.1 | m=audio 55440 RTP/SAVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:WEpOQk9LVURETFhLSkJKT0lVUlVDVU5KT05SQVFN | a=crypto:2 AES_CM_128_HMAC_SHA1_32 inline:R1dLVUFaRk1IRlZSRUdQTkZGT1FBWkhVR0RXRE1C | a=sendrecv
+06:23:46.365 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:46.365 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:46.365 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10000 started.
+06:23:46.365 [Information] SIP: Call from 100 to *43
+06:23:46.365 [Information] Calls: Call 14f3d86ea687: sip:100[4c237b3fa8] → echo:
+06:23:46.366 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:*43@127.0.0.1:46763.
+06:23:46.366 [lib Information] SIPUserAgent: Call attempt to sip:*43@127.0.0.1:46763 received a trying response INVITE 100 Trying.
+06:23:46.370 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:55440 and control destination 127.0.0.1:55441.
+06:23:46.400 [Information] SIP: Leg sip:100[4c237b3fa8] answered: local 127.0.0.1:10000 → remote 127.0.0.1:55440, codec PCMU
+06:23:46.415 [Information] SIP: SIP out 200 udp:127.0.0.1:42301 call ec0cbed98d8d4f619acf07e0e714eb2d contact sip:127.0.0.1:46763: c=IN IP4 127.0.0.1 | m=audio 10000 RTP/SAVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=crypto:1 AES_CM_128_HMAC_SHA1_80 inline:UUVCUEJGVEtTRkZBUlNRRE5SWEhQRFVWSkJBRExV | a=sendrecv
+06:23:46.415 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:*43@127.0.0.1:46763.
+06:23:46.416 [Information] SIP: SIP in ACK udp:127.0.0.1:42301 call ec0cbed98d8d4f619acf07e0e714eb2d
+06:23:46.416 [lib Debug] RTPSession: RTP or RTCP packet received before secure context ready, buffered, 1 packet(s) pending.
+06:23:46.416 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10000 and control destination 127.0.0.1:10001.
+06:23:46.416 [lib Information] SIPUserAgent: Call attempt to sip:*43@127.0.0.1:46763 was answered.
+06:23:46.416 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1110728017 remote RTP endpoint 127.0.0.1:55440.
+06:23:46.419 [Information] SIP: Leg sip:100[4c237b3fa8]: first RTP from 127.0.0.1:55440
+06:23:46.432 [lib Debug] RTPSession: Secure context ready, draining 1 buffered RTP or RTCP packet(s).
+06:23:46.432 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1935202347 remote RTP endpoint 127.0.0.1:10000.
+06:23:47.418 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 55440, Control receiver on port 55441. Reason: call hungup.
+06:23:47.418 [Information] SIP: SIP in BYE udp:127.0.0.1:42301 call ec0cbed98d8d4f619acf07e0e714eb2d reason: (none)
+06:23:47.418 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:46763 SIP/2.0.
+06:23:47.419 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10000, Control receiver on port 10001. Reason: normal.
+06:23:47.419 [Information] SIP: Leg sip:100[4c237b3fa8]: media closed (normal)
+06:23:47.419 [Information] SIP: Leg sip:100[4c237b3fa8] ended (hangup): received 51 RTP packets, sent 50 frames, 0 send errors
+06:23:47.419 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:46763.
+06:23:47.419 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:46763.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="455ab574-1c57-477f-b412-9b88c652fd01" testId="bd0fb5ba-4768-4b0b-9687-921d8e0757c5" testName="AfifPbx.Tests.CallTests.Phone_on_the_extra_sip_port_is_called_from_that_port" computerName="runnervmee2he" duration="00:00:00.5869764" startTime="2026-12-25T06:23:28.0271103+00:00" endTime="2026-12-25T06:23:28.0271106+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="455ab574-1c57-477f-b412-9b88c652fd01">
+      <Output>
+        <StdOut>06:23:27.481 [Information] SIP: SIP server listening on 127.0.0.1:59368
+06:23:27.482 [Information] SIP: SIP server listening on 127.0.0.1:58361
+06:23:27.484 [Information] SIP: Secure network SIP 59368 → 127.0.0.1:50207
+06:23:27.485 [Information] SIP: Secure network SIP 58361 → 127.0.0.1:56800
+06:23:27.492 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:59368, callback period 115s.
+06:23:27.493 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:59368.
+06:23:27.493 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:59368 at udp:127.0.0.1:59368 for sip:100@127.0.0.1:59368.
+06:23:27.494 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:59368.
+06:23:27.495 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:40583)
+06:23:27.495 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:59368.
+06:23:27.495 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:59368 in 114s.
+06:23:27.496 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:101@127.0.0.1:58361, callback period 115s.
+06:23:27.496 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:101@127.0.0.1:58361.
+06:23:27.496 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:58361 at udp:127.0.0.1:58361 for sip:101@127.0.0.1:58361.
+06:23:27.497 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:101@127.0.0.1:58361.
+06:23:27.498 [Information] SIP: Extension 101 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:49615)
+06:23:27.498 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:101@127.0.0.1:58361.
+06:23:27.498 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:101@127.0.0.1:58361 in 114s.
+06:23:27.498 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:54434 started.
+06:23:27.499 [lib Debug] SIPClientUserAgent: SIPClientUserAgent attempting to resolve 127.0.0.1:59368.
+06:23:27.499 [lib Debug] SIPClientUserAgent: SIPClientUserAgent resolved 127.0.0.1:59368 to udp:127.0.0.1:59368 in 0.01ms.
+06:23:27.499 [lib Debug] SIPUserAgent: Setting ring timeout of 20s.
+06:23:27.499 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:101@127.0.0.1:59368.
+06:23:27.500 [Information] SIP: SIP in INVITE udp:127.0.0.1:40583 call ebd59f57cf51443fbb0f872362038e4e: c=IN IP4 127.0.0.1 | m=audio 54434 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:27.500 [Information] SIP: SIP out 401 udp:127.0.0.1:40583 call ebd59f57cf51443fbb0f872362038e4e contact (none): Unauthorised
+06:23:27.513 [lib Debug] SIPClientUserAgent: Response 401 Unauthorised for sip:101@127.0.0.1:59368.
+06:23:27.515 [Information] SIP: SIP in ACK udp:127.0.0.1:40583 call ebd59f57cf51443fbb0f872362038e4e
+06:23:27.515 [Information] SIP: SIP in INVITE udp:127.0.0.1:40583 call ebd59f57cf51443fbb0f872362038e4e: c=IN IP4 127.0.0.1 | m=audio 54434 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:27.515 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:27.515 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:27.515 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10000 started.
+06:23:27.515 [Information] SIP: Call from 100 to 101
+06:23:27.516 [Information] Calls: Call 38abc0c89641: sip:100[69c5da7b65] → ext:101
+06:23:27.516 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:101@127.0.0.1:59368.
+06:23:27.516 [lib Debug] SIPServerUserAgent: UAS call ignoring progress response with status of Ringing(180) as already in Proceeding.
+06:23:27.516 [lib Information] SIPUserAgent: Call attempt to sip:101@127.0.0.1:59368 received a trying response INVITE 100 Trying.
+06:23:27.516 [lib Warning] NetServices: Address already in use exception attempting to bind socket, attempt 0.
+06:23:27.516 [lib Warning] NetServices: CreateRtpSocket failed to create and bind RTP socket(s) on 127.0.0.1:0, bind attempt 1.
+06:23:27.516 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10002 started.
+06:23:27.516 [lib Debug] SIPUserAgent: Setting ring timeout of 8s.
+06:23:27.516 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:127.0.0.1:49615.
+06:23:27.516 [Information] SIP: SIP out 180 udp:127.0.0.1:40583 call ebd59f57cf51443fbb0f872362038e4e contact sip:127.0.0.1:59368: Ringing
+06:23:27.516 [Information] SIP: SIP out INVITE udp:127.0.0.1:49615 call 066c445deca142d48347bc781870aba3: c=IN IP4 127.0.0.1 | m=audio 10002 RTP/AVP 0 8 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:8 PCMA/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:27.517 [lib Debug] SIPClientUserAgent: Information response 180 Ringing for sip:101@127.0.0.1:59368.
+06:23:27.517 [lib Information] SIPUserAgent: Call attempt to sip:101@127.0.0.1:59368 received a ringing response INVITE 180 Ringing.
+06:23:27.517 [lib Information] SIPUserAgent: Incoming call request: udp:127.0.0.1:49615&lt;-udp:127.0.0.1:58361, uri:sip:127.0.0.1:49615.
+06:23:27.517 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:27.517 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:27.518 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:52536 started.
+06:23:27.518 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10002 and control destination 127.0.0.1:10003.
+06:23:27.518 [Information] SIP: Leg sip:101[1eb1aff85d]: first RTP from 127.0.0.1:52536
+06:23:27.518 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:127.0.0.1:49615.
+06:23:27.518 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:49615 received a trying response INVITE 100 Trying.
+06:23:27.568 [Information] SIP: SIP in 200 udp:127.0.0.1:49615 call 066c445deca142d48347bc781870aba3 contact sip:127.0.0.1:49615: c=IN IP4 127.0.0.1 | m=audio 52536 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:27.568 [Information] SIP: SIP out ACK udp:127.0.0.1:49615 call 066c445deca142d48347bc781870aba3
+06:23:27.568 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:49615.
+06:23:27.569 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:52536 and control destination 127.0.0.1:52537.
+06:23:27.569 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:49615 was answered.
+06:23:27.569 [Information] SIP: Leg sip:101[1eb1aff85d] answered: local 127.0.0.1:10002 → remote 127.0.0.1:52536, codec PCMU
+06:23:27.569 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:54434 and control destination 127.0.0.1:54435.
+06:23:27.569 [Information] SIP: Leg sip:100[69c5da7b65] answered: local 127.0.0.1:10000 → remote 127.0.0.1:54434, codec PCMU
+06:23:27.569 [Information] Calls: Call 38abc0c89641: connected sip:100[69c5da7b65] ⇄ sip:101[1eb1aff85d]
+06:23:27.578 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 2100239404 remote RTP endpoint 127.0.0.1:52536.
+06:23:27.580 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 937249311 remote RTP endpoint 127.0.0.1:10002.
+06:23:27.617 [Information] SIP: SIP out 200 udp:127.0.0.1:40583 call ebd59f57cf51443fbb0f872362038e4e contact sip:127.0.0.1:59368: c=IN IP4 127.0.0.1 | m=audio 10000 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:27.617 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:101@127.0.0.1:59368.
+06:23:27.618 [Information] SIP: SIP in ACK udp:127.0.0.1:40583 call ebd59f57cf51443fbb0f872362038e4e
+06:23:27.618 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10000 and control destination 127.0.0.1:10001.
+06:23:27.618 [lib Information] SIPUserAgent: Call attempt to sip:101@127.0.0.1:59368 was answered.
+06:23:27.618 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 2130405458 remote RTP endpoint 127.0.0.1:54434.
+06:23:27.618 [Information] SIP: Leg sip:100[69c5da7b65]: first RTP from 127.0.0.1:54434
+06:23:27.619 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1987322799 remote RTP endpoint 127.0.0.1:10000.
+06:23:28.018 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:10001.
+06:23:28.019 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 54434, Control receiver on port 54435. Reason: call hungup.
+06:23:28.019 [lib Debug] RTPSession: RTCP BYE received for SSRC 2130405458, reason call hungup.
+06:23:28.019 [Information] SIP: SIP in BYE udp:127.0.0.1:40583 call ebd59f57cf51443fbb0f872362038e4e reason: (none)
+06:23:28.020 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:59368 SIP/2.0.
+06:23:28.020 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:54435.
+06:23:28.020 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10000, Control receiver on port 10001. Reason: normal.
+06:23:28.020 [Information] SIP: Leg sip:100[69c5da7b65]: media closed (normal)
+06:23:28.020 [Information] SIP: Leg sip:100[69c5da7b65] ended (hangup): received 21 RTP packets, sent 23 frames, 0 send errors
+06:23:28.020 [Information] Calls: Call 38abc0c89641: bridge ended (sip:100[69c5da7b65]: hangup; sip:101[1eb1aff85d]: up)
+06:23:28.020 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:52537.
+06:23:28.020 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10002, Control receiver on port 10003. Reason: call hungup.
+06:23:28.020 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:10003.
+06:23:28.020 [Information] SIP: Leg sip:101[1eb1aff85d]: media closed (call hungup)
+06:23:28.020 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 52536, Control receiver on port 52537. Reason: call hungup.
+06:23:28.021 [Information] SIP: Leg sip:101[1eb1aff85d] ended (hangup): received 26 RTP packets, sent 23 frames, 0 send errors
+06:23:28.021 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:101@127.0.0.1:58361.
+06:23:28.022 [Information] SIP: SIP in BYE udp:127.0.0.1:49615 call 066c445deca142d48347bc781870aba3 reason: (none)
+06:23:28.022 [Information] SIP: SIP out BYE udp:127.0.0.1:49615 call 066c445deca142d48347bc781870aba3 reason: (none)
+06:23:28.022 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:59368.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="a8defe17-0949-436f-8ab0-32dadc7fa6f9" testId="b535b518-d965-1847-5c0c-c22e53c5fa4e" testName="AfifPbx.Tests.CallTests.Wrong_password_cannot_register" computerName="runnervmee2he" duration="00:00:00.0388560" startTime="2026-12-25T06:23:39.9361007+00:00" endTime="2026-12-25T06:23:39.9361009+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a8defe17-0949-436f-8ab0-32dadc7fa6f9">
+      <Output>
+        <StdOut>06:23:39.930 [Information] SIP: SIP server listening on 127.0.0.1:38256
+06:23:39.931 [Information] SIP: Secure network SIP 38256 → 127.0.0.1:35988
+06:23:39.932 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:38256, callback period 115s.
+06:23:39.932 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:38256.
+06:23:39.932 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:38256 at udp:127.0.0.1:38256 for sip:100@127.0.0.1:38256.
+06:23:39.932 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:38256.
+06:23:39.933 [lib Warning] SIPRequestAuthenticator: Authentication token check failed for realm=afif-pbx, username=100, uri=sip:127.0.0.1:38256, nonce=18766244101046357760, method=REGISTER.
+06:23:39.933 [lib Debug] SIPRegistrationUserAgent: Server auth response Unauthorised received for sip:100@127.0.0.1:38256.
+06:23:39.933 [lib Warning] SIPRegistrationUserAgent: Registration unequivocal failure with Unauthorised for sip:100@127.0.0.1:38256 ,no further registration attempts will be made.
+06:23:39.935 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:38256.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="6521e3cd-c6e6-4bd3-bdb2-e43e73c92fa3" testId="a017d54d-c41f-c0b2-b04e-fec1d5149e88" testName="AfifPbx.Tests.CallTests.Calls_are_recorded_when_enabled" computerName="runnervmee2he" duration="00:00:02.7432265" startTime="2026-12-25T06:23:43.3230897+00:00" endTime="2026-12-25T06:23:43.3230899+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6521e3cd-c6e6-4bd3-bdb2-e43e73c92fa3">
+      <Output>
+        <StdOut>06:23:40.609 [Information] SIP: SIP server listening on 127.0.0.1:56271
+06:23:40.610 [Information] SIP: Secure network SIP 56271 → 127.0.0.1:59944
+06:23:40.611 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:56271, callback period 115s.
+06:23:40.611 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:56271.
+06:23:40.611 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:56271 at udp:127.0.0.1:56271 for sip:100@127.0.0.1:56271.
+06:23:40.612 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:56271.
+06:23:40.612 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:56782)
+06:23:40.612 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:56271.
+06:23:40.612 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:56271 in 114s.
+06:23:40.613 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:101@127.0.0.1:56271, callback period 115s.
+06:23:40.613 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:101@127.0.0.1:56271.
+06:23:40.613 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:56271 at udp:127.0.0.1:56271 for sip:101@127.0.0.1:56271.
+06:23:40.614 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:101@127.0.0.1:56271.
+06:23:40.614 [Information] SIP: Extension 101 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:59761)
+06:23:40.614 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:101@127.0.0.1:56271.
+06:23:40.614 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:101@127.0.0.1:56271 in 114s.
+06:23:40.614 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:39940 started.
+06:23:40.615 [lib Debug] SIPClientUserAgent: SIPClientUserAgent attempting to resolve 127.0.0.1:56271.
+06:23:40.615 [lib Debug] SIPClientUserAgent: SIPClientUserAgent resolved 127.0.0.1:56271 to udp:127.0.0.1:56271 in 0.01ms.
+06:23:40.615 [lib Debug] SIPUserAgent: Setting ring timeout of 20s.
+06:23:40.615 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:101@127.0.0.1:56271.
+06:23:40.615 [Information] SIP: SIP in INVITE udp:127.0.0.1:56782 call 47d0150b7798479cb1f4c21a6619606b: c=IN IP4 127.0.0.1 | m=audio 39940 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:40.615 [Information] SIP: SIP out 401 udp:127.0.0.1:56782 call 47d0150b7798479cb1f4c21a6619606b contact (none): Unauthorised
+06:23:40.615 [lib Debug] SIPClientUserAgent: Response 401 Unauthorised for sip:101@127.0.0.1:56271.
+06:23:40.615 [Information] SIP: SIP in ACK udp:127.0.0.1:56782 call 47d0150b7798479cb1f4c21a6619606b
+06:23:40.615 [Information] SIP: SIP in INVITE udp:127.0.0.1:56782 call 47d0150b7798479cb1f4c21a6619606b: c=IN IP4 127.0.0.1 | m=audio 39940 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:40.616 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:40.616 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:40.616 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10000 started.
+06:23:40.616 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:101@127.0.0.1:56271.
+06:23:40.616 [lib Information] SIPUserAgent: Call attempt to sip:101@127.0.0.1:56271 received a trying response INVITE 100 Trying.
+06:23:40.616 [Information] SIP: Call from 100 to 101
+06:23:40.616 [Information] Calls: Call 9e9b73723ed1: sip:100[72b2e0182a] → ext:101
+06:23:40.616 [lib Debug] SIPServerUserAgent: UAS call ignoring progress response with status of Ringing(180) as already in Proceeding.
+06:23:40.616 [lib Warning] NetServices: Address already in use exception attempting to bind socket, attempt 0.
+06:23:40.616 [lib Warning] NetServices: CreateRtpSocket failed to create and bind RTP socket(s) on 127.0.0.1:0, bind attempt 1.
+06:23:40.616 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10002 started.
+06:23:40.616 [lib Debug] SIPUserAgent: Setting ring timeout of 8s.
+06:23:40.616 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:127.0.0.1:59761.
+06:23:40.616 [Information] SIP: SIP out INVITE udp:127.0.0.1:59761 call 116edb8fa34147b4928e18336a90e620: c=IN IP4 127.0.0.1 | m=audio 10002 RTP/AVP 0 8 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:8 PCMA/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:40.616 [Information] SIP: SIP out 180 udp:127.0.0.1:56782 call 47d0150b7798479cb1f4c21a6619606b contact sip:127.0.0.1:56271: Ringing
+06:23:40.616 [lib Information] SIPUserAgent: Incoming call request: udp:127.0.0.1:59761&lt;-udp:127.0.0.1:56271, uri:sip:127.0.0.1:59761.
+06:23:40.617 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:40.617 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:40.617 [lib Debug] SIPClientUserAgent: Information response 180 Ringing for sip:101@127.0.0.1:56271.
+06:23:40.617 [lib Information] SIPUserAgent: Call attempt to sip:101@127.0.0.1:56271 received a ringing response INVITE 180 Ringing.
+06:23:40.617 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:54140 started.
+06:23:40.617 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:127.0.0.1:59761.
+06:23:40.617 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:59761 received a trying response INVITE 100 Trying.
+06:23:40.617 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10002 and control destination 127.0.0.1:10003.
+06:23:40.617 [Information] SIP: SIP in 180 udp:127.0.0.1:59761 call 116edb8fa34147b4928e18336a90e620 contact sip:127.0.0.1:59761: Ringing
+06:23:40.617 [Information] SIP: Leg sip:101[8443593eb1]: first RTP from 127.0.0.1:54140
+06:23:40.617 [lib Debug] SIPClientUserAgent: Information response 180 Ringing for sip:127.0.0.1:59761.
+06:23:40.617 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:59761 received a ringing response INVITE 180 Ringing.
+06:23:40.667 [Information] SIP: SIP in 200 udp:127.0.0.1:59761 call 116edb8fa34147b4928e18336a90e620 contact sip:127.0.0.1:59761: c=IN IP4 127.0.0.1 | m=audio 54140 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:40.668 [Information] SIP: SIP out ACK udp:127.0.0.1:59761 call 116edb8fa34147b4928e18336a90e620
+06:23:40.668 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:59761.
+06:23:40.668 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:54140 and control destination 127.0.0.1:54141.
+06:23:40.668 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:59761 was answered.
+06:23:40.668 [Information] SIP: Leg sip:101[8443593eb1] answered: local 127.0.0.1:10002 → remote 127.0.0.1:54140, codec PCMU
+06:23:40.668 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:39940 and control destination 127.0.0.1:39941.
+06:23:40.668 [Information] SIP: Leg sip:100[72b2e0182a] answered: local 127.0.0.1:10000 → remote 127.0.0.1:39940, codec PCMU
+06:23:40.669 [Information] Calls: Call 9e9b73723ed1: connected sip:100[72b2e0182a] ⇄ sip:101[8443593eb1]
+06:23:40.677 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 75679711 remote RTP endpoint 127.0.0.1:54140.
+06:23:40.680 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 256632813 remote RTP endpoint 127.0.0.1:10002.
+06:23:40.717 [Information] SIP: SIP out 200 udp:127.0.0.1:56782 call 47d0150b7798479cb1f4c21a6619606b contact sip:127.0.0.1:56271: c=IN IP4 127.0.0.1 | m=audio 10000 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:40.717 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:101@127.0.0.1:56271.
+06:23:40.717 [Information] SIP: SIP in ACK udp:127.0.0.1:56782 call 47d0150b7798479cb1f4c21a6619606b
+06:23:40.717 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10000 and control destination 127.0.0.1:10001.
+06:23:40.717 [lib Information] SIPUserAgent: Call attempt to sip:101@127.0.0.1:56271 was answered.
+06:23:40.718 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 2014363739 remote RTP endpoint 127.0.0.1:39940.
+06:23:40.718 [Information] SIP: Leg sip:100[72b2e0182a]: first RTP from 127.0.0.1:39940
+06:23:40.720 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1193108024 remote RTP endpoint 127.0.0.1:10000.
+06:23:43.218 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:10001.
+06:23:43.218 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 39940, Control receiver on port 39941. Reason: call hungup.
+06:23:43.218 [lib Debug] RTPSession: RTCP BYE received for SSRC 2014363739, reason call hungup.
+06:23:43.219 [Information] SIP: SIP in BYE udp:127.0.0.1:56782 call 47d0150b7798479cb1f4c21a6619606b reason: (none)
+06:23:43.219 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:56271 SIP/2.0.
+06:23:43.219 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:39941.
+06:23:43.219 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10000, Control receiver on port 10001. Reason: normal.
+06:23:43.219 [Information] SIP: Leg sip:100[72b2e0182a]: media closed (normal)
+06:23:43.219 [Information] SIP: Leg sip:100[72b2e0182a] ended (hangup): received 125 RTP packets, sent 127 frames, 0 send errors
+06:23:43.219 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:56271.
+06:23:43.219 [Information] Calls: Call 9e9b73723ed1: bridge ended (sip:100[72b2e0182a]: hangup; sip:101[8443593eb1]: up)
+06:23:43.219 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:54141.
+06:23:43.219 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10002, Control receiver on port 10003. Reason: call hungup.
+06:23:43.219 [Information] SIP: Leg sip:101[8443593eb1]: media closed (call hungup)
+06:23:43.219 [Information] SIP: Leg sip:101[8443593eb1] ended (hangup): received 131 RTP packets, sent 127 frames, 0 send errors
+06:23:43.220 [Information] SIP: SIP out BYE udp:127.0.0.1:59761 call 116edb8fa34147b4928e18336a90e620 reason: (none)
+06:23:43.220 [lib Debug] RTPSession: RTCP BYE received for SSRC 256632813, reason call hungup.
+06:23:43.220 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:59761 SIP/2.0.
+06:23:43.220 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:10003.
+06:23:43.220 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 54140, Control receiver on port 54141. Reason: normal.
+06:23:43.220 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:59761.
+06:23:43.237 [lib Debug] MediaStream: RTP packet for audio not sent, the RTP session is closed.
+06:23:43.321 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:101@127.0.0.1:56271.
+06:23:43.321 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:56271.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="15322bac-1e10-48e5-8734-470d8154a929" testId="ddff3acd-dfd8-da10-ec35-75d73bc9b00f" testName="AfifPbx.Tests.TailscaleTests.Status_serializes_like_the_web_panel_does" computerName="runnervmee2he" duration="00:00:00.0083527" startTime="2026-12-25T06:23:47.5599585+00:00" endTime="2026-12-25T06:23:47.5599588+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="15322bac-1e10-48e5-8734-470d8154a929" />
+    <UnitTestResult executionId="b806a2d1-9ed0-4b4e-bd61-8a95ef3ac1a8" testId="87875056-81e4-20dd-b4a4-bef672fc5fbe" testName="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;+962797145155&quot;, expected: &quot;+962797145155&quot;)" computerName="runnervmee2he" duration="00:00:00.0010206" startTime="2026-12-25T06:23:25.5982501+00:00" endTime="2026-12-25T06:23:25.5982504+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b806a2d1-9ed0-4b4e-bd61-8a95ef3ac1a8" />
+    <UnitTestResult executionId="893fe77b-81b0-482b-9741-ad5e4579656f" testId="16f6afa4-dd0b-777b-8c7b-70629a832f55" testName="AfifPbx.Tests.SmsPduTests.Decodes_ucs2_arabic" computerName="runnervmee2he" duration="00:00:00.0137604" startTime="2026-12-25T06:23:25.5664442+00:00" endTime="2026-12-25T06:23:25.5664630+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="893fe77b-81b0-482b-9741-ad5e4579656f" />
+    <UnitTestResult executionId="29b93066-ea01-4670-8570-046a00e7b9de" testId="65bd4a84-559c-cb5f-f193-f22525f6f0d7" testName="AfifPbx.Tests.MediaTests.Dtmf_detects_every_key_and_ignores_noise" computerName="runnervmee2he" duration="00:00:00.0371621" startTime="2026-12-25T06:23:25.6617200+00:00" endTime="2026-12-25T06:23:25.6617201+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="29b93066-ea01-4670-8570-046a00e7b9de" />
+    <UnitTestResult executionId="759be89d-14d7-41fb-b314-d5337da76de4" testId="3817f5db-0d09-a3d7-0acc-39637258c61a" testName="AfifPbx.Tests.CallTests.Phones_can_text_each_other" computerName="runnervmee2he" duration="00:00:00.0553084" startTime="2026-12-25T06:23:28.0834884+00:00" endTime="2026-12-25T06:23:28.0834886+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="759be89d-14d7-41fb-b314-d5337da76de4">
+      <Output>
+        <StdOut>06:23:28.055 [Information] SIP: SIP server listening on 127.0.0.1:41858
+06:23:28.056 [Information] SIP: Secure network SIP 41858 → 127.0.0.1:44094
+06:23:28.058 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:41858, callback period 115s.
+06:23:28.058 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:41858.
+06:23:28.058 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:41858 at udp:127.0.0.1:41858 for sip:100@127.0.0.1:41858.
+06:23:28.059 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:41858.
+06:23:28.060 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:46915)
+06:23:28.060 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:41858.
+06:23:28.060 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:41858 in 114s.
+06:23:28.061 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:101@127.0.0.1:41858, callback period 115s.
+06:23:28.061 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:101@127.0.0.1:41858.
+06:23:28.061 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:41858 at udp:127.0.0.1:41858 for sip:101@127.0.0.1:41858.
+06:23:28.062 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:101@127.0.0.1:41858.
+06:23:28.063 [Information] SIP: Extension 101 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:56379)
+06:23:28.063 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:101@127.0.0.1:41858.
+06:23:28.063 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:101@127.0.0.1:41858 in 114s.
+06:23:28.071 [lib Debug] SIPNonInviteClientUserAgent: Server response 401 Unauthorised received for MESSAGE to sip:101@127.0.0.1:41858.
+06:23:28.075 [Information] SIP: Message from 100 to extension 101
+06:23:28.078 [lib Debug] SIPNonInviteClientUserAgent: Server response Ok Ok received for authenticated MESSAGE to sip:101@127.0.0.1:41858.
+06:23:28.080 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:101@127.0.0.1:41858.
+06:23:28.080 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:41858.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0243d035-6d88-49c4-a1f3-344126946049" testId="1ae1ec3d-f807-d1bc-5aed-a48e0f2b2177" testName="AfifPbx.Tests.WinUsbChooseTests.Settings_override_detection" computerName="runnervmee2he" duration="00:00:00.0002420" startTime="2026-12-25T06:23:25.6571601+00:00" endTime="2026-12-25T06:23:25.6571603+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0243d035-6d88-49c4-a1f3-344126946049" />
+    <UnitTestResult executionId="a507959b-3ead-464f-8b67-b8286ae00381" testId="ba421149-3283-17c7-67b2-1d95ed21d18c" testName="AfifPbx.Tests.TailscaleTests.Switching_on_starts_the_built_in_engine_and_switching_off_stops_it" computerName="runnervmee2he" duration="00:00:00.1190013" startTime="2026-12-25T06:23:47.7943235+00:00" endTime="2026-12-25T06:23:47.7943239+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a507959b-3ead-464f-8b67-b8286ae00381" />
+    <UnitTestResult executionId="bc1add53-afbf-4ecf-8f3d-3fcf80219fa9" testId="ca7ab5e2-7960-97ff-2008-2fd73235ad90" testName="AfifPbx.Tests.TailscaleTests.Points_the_domain_at_the_secure_network_address" computerName="runnervmee2he" duration="00:00:00.1276490" startTime="2026-12-25T06:23:47.5504114+00:00" endTime="2026-12-25T06:23:47.5504118+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bc1add53-afbf-4ecf-8f3d-3fcf80219fa9" />
+    <UnitTestResult executionId="7321a4e0-2ad1-48b1-99a6-aef5c5b532ab" testId="7c116479-a691-42e3-5a6f-831c7cb81e22" testName="AfifPbx.Tests.CallTests.Sms_are_received_and_sent" computerName="runnervmee2he" duration="00:00:00.2626166" startTime="2026-12-25T06:23:27.0766810+00:00" endTime="2026-12-25T06:23:27.0766812+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7321a4e0-2ad1-48b1-99a6-aef5c5b532ab">
+      <Output>
+        <StdOut>06:23:26.845 [Information] SIP: SIP server listening on 127.0.0.1:34474
+06:23:26.846 [Information] SIP: Secure network SIP 34474 → 127.0.0.1:59669
+06:23:26.854 [Debug] GSM: AT &gt; AT
+06:23:26.856 [Debug] GSM: AT &lt; OK
+06:23:26.858 [Debug] GSM: AT &gt; ATZ
+06:23:26.858 [Debug] GSM: AT &lt; OK
+06:23:26.858 [Debug] GSM: AT &gt; ATE0
+06:23:26.858 [Debug] GSM: AT &lt; OK
+06:23:26.859 [Debug] GSM: AT &gt; AT+CMEE=0
+06:23:26.860 [Debug] GSM: AT &lt; OK
+06:23:26.860 [Debug] GSM: AT &gt; AT+CGMI
+06:23:26.860 [Debug] GSM: AT &lt; huawei
+06:23:26.860 [Debug] GSM: AT &lt; OK
+06:23:26.860 [Debug] GSM: AT &gt; AT+CGMM
+06:23:26.861 [Debug] GSM: AT &lt; E303
+06:23:26.861 [Debug] GSM: AT &lt; OK
+06:23:26.861 [Debug] GSM: AT &gt; AT+CGMR
+06:23:26.861 [Debug] GSM: AT &lt; 21.157.00.00.00
+06:23:26.861 [Debug] GSM: AT &lt; OK
+06:23:26.861 [Debug] GSM: AT &gt; AT+CGSN
+06:23:26.861 [Debug] GSM: AT &lt; 861234567890123
+06:23:26.861 [Debug] GSM: AT &lt; OK
+06:23:26.861 [Debug] GSM: AT &gt; AT+CPIN?
+06:23:26.861 [Debug] GSM: AT &lt; +CPIN: READY
+06:23:26.861 [Debug] GSM: AT &lt; OK
+06:23:26.862 [Debug] GSM: AT &gt; AT+CIMI
+06:23:26.862 [Debug] GSM: AT &lt; 416011234567890
+06:23:26.862 [Debug] GSM: AT &lt; OK
+06:23:26.862 [Debug] GSM: AT &gt; AT^CVOICE?
+06:23:26.862 [Debug] GSM: AT &lt; ^CVOICE:0,8000,16,20
+06:23:26.862 [Debug] GSM: AT &lt; OK
+06:23:26.862 [Debug] GSM: AT &gt; AT^DDSETEX=0
+06:23:26.862 [Debug] GSM: AT &lt; OK
+06:23:26.862 [Debug] GSM: AT &gt; AT+CHUP
+06:23:26.862 [Debug] GSM: AT &lt; OK
+06:23:26.862 [Information] GSM: GSM startup call cleanup: OK
+06:23:26.862 [Debug] GSM: AT &gt; AT+COPS=3,0
+06:23:26.862 [Debug] GSM: AT &lt; OK
+06:23:26.862 [Debug] GSM: AT &gt; AT+CREG=2
+06:23:26.862 [Debug] GSM: AT &lt; OK
+06:23:26.862 [Debug] GSM: AT &gt; AT+CLIP=1
+06:23:26.862 [Debug] GSM: AT &lt; OK
+06:23:26.862 [Debug] GSM: AT &gt; AT+CCWA=0
+06:23:26.862 [Debug] GSM: AT &lt; OK
+06:23:26.862 [Debug] GSM: AT &gt; AT+CSSN=1,1
+06:23:26.863 [Debug] GSM: AT &lt; OK
+06:23:26.863 [Debug] GSM: AT &gt; AT+CMGF=0
+06:23:26.863 [Debug] GSM: AT &lt; OK
+06:23:26.863 [Debug] GSM: AT &gt; AT+CPMS="SM","SM","SM"
+06:23:26.863 [Debug] GSM: AT &lt; OK
+06:23:26.863 [Debug] GSM: AT &gt; AT+CNMI=2,1,0,2,0
+06:23:26.863 [Debug] GSM: AT &lt; OK
+06:23:26.863 [Debug] GSM: AT &gt; AT+CNUM
+06:23:26.863 [Debug] GSM: AT &lt; +CNUM: "","+962790000000",145
+06:23:26.863 [Debug] GSM: AT &lt; OK
+06:23:26.867 [Debug] GSM: AT &gt; AT+CSQ
+06:23:26.868 [Debug] GSM: AT &lt; +CSQ: 21,99
+06:23:26.868 [Debug] GSM: AT &lt; OK
+06:23:26.868 [Debug] GSM: AT &gt; AT+CREG?
+06:23:26.868 [Debug] GSM: AT &lt; +CREG: 2,1,"1A2B","3C4D"
+06:23:26.868 [Debug] GSM: AT &lt; OK
+06:23:26.869 [Debug] GSM: AT &gt; AT+COPS?
+06:23:26.869 [Debug] GSM: AT &lt; +COPS: 0,0,"Zain JO",2
+06:23:26.869 [Debug] GSM: AT &lt; OK
+06:23:26.871 [Debug] GSM: AT &gt; AT+CMGL=4
+06:23:26.871 [Debug] GSM: AT &lt; OK
+06:23:26.872 [Debug] GSM: AT &gt; AT+CMGL=4
+06:23:26.872 [Debug] GSM: AT &lt; OK
+06:23:26.872 [Information] GSM: GSM dongle ready: huawei E303 on FAKE-AT/FAKE-AUDIO
+06:23:26.948 [Debug] GSM: AT &lt; +CMTI: "SM",3
+06:23:26.950 [Debug] GSM: AT &gt; AT+CMGR=3
+06:23:26.951 [Debug] GSM: AT &lt; +CMGR: 0,,24
+06:23:26.951 [Debug] GSM: AT &lt; 00040C916972191122330008621070210000001406450631062D0628062700200041004600490046
+06:23:26.952 [Debug] GSM: AT &lt; OK
+06:23:26.960 [Debug] GSM: AT &gt; AT+CMGD=3
+06:23:26.960 [Debug] GSM: AT &lt; OK
+06:23:27.063 [Debug] GSM: AT &gt; AT+CMGF=0
+06:23:27.064 [Debug] GSM: AT &lt; OK
+06:23:27.066 [Debug] GSM: AT &gt; AT+CMGS=29
+06:23:27.067 [Debug] GSM: AT &gt; 0001000A817019325476000013C8329BFD0699E5EF3628684C1A5B502116\x1a
+06:23:27.068 [Debug] GSM: AT &lt; +CMGS: 7
+06:23:27.068 [Debug] GSM: AT &lt; OK</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="6607d3ba-81ab-48a2-b9f6-2ff6488d00d6" testId="8c2ec327-074c-cafe-219f-9c665f714029" testName="AfifPbx.Tests.MediaTests.Dtmf_survives_g711" computerName="runnervmee2he" duration="00:00:00.0506897" startTime="2026-12-25T06:23:25.6455737+00:00" endTime="2026-12-25T06:23:25.6455739+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6607d3ba-81ab-48a2-b9f6-2ff6488d00d6" />
+    <UnitTestResult executionId="1a045ca4-ffbf-4439-a966-83112842cdb3" testId="60e3ad52-e24b-c37d-6d3b-e9df05e80300" testName="AfifPbx.Tests.CallTests.Phone_on_the_secure_network_reaches_the_pbx_through_the_relay" computerName="runnervmee2he" duration="00:00:01.2713213" startTime="2026-12-25T06:23:29.3546521+00:00" endTime="2026-12-25T06:23:29.3546523+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1a045ca4-ffbf-4439-a966-83112842cdb3">
+      <Output>
+        <StdOut>06:23:28.111 [Information] SIP: SIP server listening on 127.0.0.1:51595
+06:23:28.112 [Information] SIP: Secure network SIP 51595 → 127.0.0.1:44502
+06:23:28.204 [Information] Tailscale: Secure network engine started (pid 14196)
+06:23:28.213 [Information] Tailscale: Secure network: relaying 51 UDP ports on 127.0.0.2 (0 failed)
+06:23:28.213 [Information] Tailscale: Secure network: afif-net ready (control 127.0.0.1:42335, afif-pbx)
+06:23:28.371 [Information] Tailscale: Secure network address: 127.0.0.2
+secure network: Connected 127.0.0.2
+06:23:28.376 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.2:51595, callback period 115s.
+06:23:28.376 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.2:51595.
+06:23:28.376 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.2:51595 at udp:127.0.0.2:51595 for sip:100@127.0.0.2:51595.
+06:23:28.378 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.2:51595.
+06:23:28.378 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:37044)
+06:23:28.379 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.2:51595.
+06:23:28.379 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.2:51595 in 115s.
+06:23:28.379 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:60758 started.
+06:23:28.379 [lib Debug] SIPClientUserAgent: SIPClientUserAgent attempting to resolve 127.0.0.2:51595.
+06:23:28.379 [lib Debug] SIPClientUserAgent: SIPClientUserAgent resolved 127.0.0.2:51595 to udp:127.0.0.2:51595 in 0.01ms.
+06:23:28.379 [lib Debug] SIPUserAgent: Setting ring timeout of 20s.
+06:23:28.379 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:*43@127.0.0.2:51595.
+06:23:28.380 [Information] SIP: SIP in INVITE udp:127.0.0.1:37044 call 1a59a05848754cd59654195e2bfb8ea3: c=IN IP4 127.0.0.1 | m=audio 60758 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:28.380 [Information] SIP: SIP out 401 udp:127.0.0.1:37044 call 1a59a05848754cd59654195e2bfb8ea3 contact (none): Unauthorised
+06:23:28.380 [lib Debug] SIPClientUserAgent: Response 401 Unauthorised for sip:*43@127.0.0.2:51595.
+06:23:28.381 [Information] SIP: SIP in ACK udp:127.0.0.1:37044 call 1a59a05848754cd59654195e2bfb8ea3
+06:23:28.381 [Information] SIP: SIP in INVITE udp:127.0.0.1:37044 call 1a59a05848754cd59654195e2bfb8ea3: c=IN IP4 127.0.0.1 | m=audio 60758 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:28.381 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:28.382 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:28.382 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:21300 started.
+06:23:28.382 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:*43@127.0.0.2:51595.
+06:23:28.382 [lib Information] SIPUserAgent: Call attempt to sip:*43@127.0.0.2:51595 received a trying response INVITE 100 Trying.
+06:23:28.382 [Information] SIP: Call from 100 to *43
+06:23:28.382 [Information] Calls: Call 7718140508ae: sip:100[b18b5d89a8] → echo:
+06:23:28.383 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:60758 and control destination 127.0.0.1:60759.
+06:23:28.383 [Information] SIP: Leg sip:100[b18b5d89a8] answered: local 127.0.0.1:21300 → remote 127.0.0.1:60758, codec PCMU
+06:23:28.432 [Information] SIP: SIP out 200 udp:127.0.0.1:37044 call 1a59a05848754cd59654195e2bfb8ea3 contact sip:127.0.0.2:51595: c=IN IP4 127.0.0.2 | m=audio 21300 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:28.433 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:*43@127.0.0.2:51595.
+06:23:28.433 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.2:21300 and control destination 127.0.0.2:21301.
+06:23:28.433 [lib Information] SIPUserAgent: Call attempt to sip:*43@127.0.0.2:51595 was answered.
+v=0&#xD;
+o=- 1587475620 0 IN IP4 127.0.0.1&#xD;
+s=sipsorcery&#xD;
+c=IN IP4 127.0.0.2&#xD;
+t=0 0&#xD;
+m=audio 21300 RTP/AVP 0 101&#xD;
+a=mid:0&#xD;
+a=rtpmap:0 PCMU/8000&#xD;
+a=rtpmap:101 telephone-event/8000&#xD;
+a=fmtp:101 0-16&#xD;
+a=sendrecv&#xD;
+a=ssrc:1367190183 cname:6e892d77-0716-4847-b832-9b55b51bdf80&#xD;
+
+06:23:28.433 [Information] SIP: SIP in ACK udp:127.0.0.1:37044 call 1a59a05848754cd59654195e2bfb8ea3
+06:23:28.437 [lib Debug] MediaStream: audio end point switched for RTP ssrc 2096779824 from 127.0.0.1:60758 to 127.0.0.1:34677.
+06:23:28.437 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 2096779824 remote RTP endpoint 127.0.0.1:34677.
+06:23:28.437 [Information] SIP: Leg sip:100[b18b5d89a8]: first RTP from 127.0.0.1:34677
+06:23:28.444 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1367190183 remote RTP endpoint 127.0.0.2:21300.
+06:23:29.346 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.2:21301.
+06:23:29.346 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 60758, Control receiver on port 60759. Reason: call hungup.
+06:23:29.347 [lib Debug] RTPSession: RTCP BYE received for SSRC 2096779824, reason call hungup.
+06:23:29.347 [Information] SIP: SIP in BYE udp:127.0.0.1:37044 call 1a59a05848754cd59654195e2bfb8ea3 reason: (none)
+06:23:29.347 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.2:51595 SIP/2.0.
+06:23:29.347 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:34678.
+06:23:29.347 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 21300, Control receiver on port 21301. Reason: normal.
+06:23:29.347 [Information] SIP: Leg sip:100[b18b5d89a8]: media closed (normal)
+06:23:29.347 [Information] SIP: Leg sip:100[b18b5d89a8] ended (hangup): received 46 RTP packets, sent 45 frames, 0 send errors
+06:23:29.348 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.2:51595.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="feb73156-5465-4462-bcf7-31689658e112" testId="d7afc11e-f181-dcde-c538-53dbbaea0d3d" testName="AfifPbx.Tests.CallTests.Sms_waits_for_an_offline_phone_and_is_delivered_when_it_registers" computerName="runnervmee2he" duration="00:00:00.3611448" startTime="2026-12-25T06:23:27.4385120+00:00" endTime="2026-12-25T06:23:27.4385123+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="feb73156-5465-4462-bcf7-31689658e112">
+      <Output>
+        <StdOut>06:23:27.119 [Information] SIP: SIP server listening on 127.0.0.1:36477
+06:23:27.121 [Information] SIP: Secure network SIP 36477 → 127.0.0.1:40722
+06:23:27.123 [Debug] GSM: AT &gt; AT
+06:23:27.123 [Debug] GSM: AT &lt; OK
+06:23:27.123 [Debug] GSM: AT &gt; ATZ
+06:23:27.123 [Debug] GSM: AT &lt; OK
+06:23:27.123 [Debug] GSM: AT &gt; ATE0
+06:23:27.123 [Debug] GSM: AT &lt; OK
+06:23:27.123 [Debug] GSM: AT &gt; AT+CMEE=0
+06:23:27.123 [Debug] GSM: AT &lt; OK
+06:23:27.123 [Debug] GSM: AT &gt; AT+CGMI
+06:23:27.123 [Debug] GSM: AT &lt; huawei
+06:23:27.123 [Debug] GSM: AT &lt; OK
+06:23:27.124 [Debug] GSM: AT &gt; AT+CGMM
+06:23:27.124 [Debug] GSM: AT &lt; E303
+06:23:27.124 [Debug] GSM: AT &lt; OK
+06:23:27.124 [Debug] GSM: AT &gt; AT+CGMR
+06:23:27.124 [Debug] GSM: AT &lt; 21.157.00.00.00
+06:23:27.124 [Debug] GSM: AT &lt; OK
+06:23:27.124 [Debug] GSM: AT &gt; AT+CGSN
+06:23:27.124 [Debug] GSM: AT &lt; 861234567890123
+06:23:27.124 [Debug] GSM: AT &lt; OK
+06:23:27.124 [Debug] GSM: AT &gt; AT+CPIN?
+06:23:27.124 [Debug] GSM: AT &lt; +CPIN: READY
+06:23:27.124 [Debug] GSM: AT &lt; OK
+06:23:27.124 [Debug] GSM: AT &gt; AT+CIMI
+06:23:27.124 [Debug] GSM: AT &lt; 416011234567890
+06:23:27.124 [Debug] GSM: AT &lt; OK
+06:23:27.124 [Debug] GSM: AT &gt; AT^CVOICE?
+06:23:27.124 [Debug] GSM: AT &lt; ^CVOICE:0,8000,16,20
+06:23:27.124 [Debug] GSM: AT &lt; OK
+06:23:27.124 [Debug] GSM: AT &gt; AT^DDSETEX=0
+06:23:27.124 [Debug] GSM: AT &lt; OK
+06:23:27.124 [Debug] GSM: AT &gt; AT+CHUP
+06:23:27.124 [Debug] GSM: AT &lt; OK
+06:23:27.124 [Information] GSM: GSM startup call cleanup: OK
+06:23:27.124 [Debug] GSM: AT &gt; AT+COPS=3,0
+06:23:27.125 [Debug] GSM: AT &lt; OK
+06:23:27.125 [Debug] GSM: AT &gt; AT+CREG=2
+06:23:27.125 [Debug] GSM: AT &lt; OK
+06:23:27.125 [Debug] GSM: AT &gt; AT+CLIP=1
+06:23:27.125 [Debug] GSM: AT &lt; OK
+06:23:27.125 [Debug] GSM: AT &gt; AT+CCWA=0
+06:23:27.125 [Debug] GSM: AT &lt; OK
+06:23:27.125 [Debug] GSM: AT &gt; AT+CSSN=1,1
+06:23:27.125 [Debug] GSM: AT &lt; OK
+06:23:27.125 [Debug] GSM: AT &gt; AT+CMGF=0
+06:23:27.125 [Debug] GSM: AT &lt; OK
+06:23:27.125 [Debug] GSM: AT &gt; AT+CPMS="SM","SM","SM"
+06:23:27.125 [Debug] GSM: AT &lt; OK
+06:23:27.125 [Debug] GSM: AT &gt; AT+CNMI=2,1,0,2,0
+06:23:27.125 [Debug] GSM: AT &lt; OK
+06:23:27.125 [Debug] GSM: AT &gt; AT+CNUM
+06:23:27.125 [Debug] GSM: AT &lt; +CNUM: "","+962790000000",145
+06:23:27.125 [Debug] GSM: AT &lt; OK
+06:23:27.126 [Debug] GSM: AT &gt; AT+CSQ
+06:23:27.126 [Debug] GSM: AT &lt; +CSQ: 21,99
+06:23:27.126 [Debug] GSM: AT &lt; OK
+06:23:27.126 [Debug] GSM: AT &gt; AT+CREG?
+06:23:27.126 [Debug] GSM: AT &lt; +CREG: 2,1,"1A2B","3C4D"
+06:23:27.126 [Debug] GSM: AT &lt; OK
+06:23:27.126 [Debug] GSM: AT &gt; AT+COPS?
+06:23:27.126 [Debug] GSM: AT &lt; +COPS: 0,0,"Zain JO",2
+06:23:27.126 [Debug] GSM: AT &lt; OK
+06:23:27.126 [Debug] GSM: AT &gt; AT+CMGL=4
+06:23:27.126 [Debug] GSM: AT &lt; OK
+06:23:27.127 [Debug] GSM: AT &gt; AT+CMGL=4
+06:23:27.127 [Debug] GSM: AT &lt; OK
+06:23:27.127 [Information] GSM: GSM dongle ready: huawei E303 on FAKE-AT/FAKE-AUDIO
+06:23:27.222 [Debug] GSM: AT &lt; +CMTI: "SM",4
+06:23:27.222 [Debug] GSM: AT &gt; AT+CMGR=4
+06:23:27.222 [Debug] GSM: AT &lt; +CMGR: 0,,24
+06:23:27.222 [Debug] GSM: AT &lt; 00040C916972191122330008621070210000001406450631062D0628062700200041004600490046
+06:23:27.222 [Debug] GSM: AT &lt; OK
+06:23:27.227 [Debug] GSM: AT &gt; AT+CMGD=4
+06:23:27.228 [Debug] GSM: AT &lt; OK
+06:23:27.324 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:36477, callback period 115s.
+06:23:27.324 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:36477.
+06:23:27.324 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:36477 at udp:127.0.0.1:36477 for sip:100@127.0.0.1:36477.
+06:23:27.325 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:36477.
+06:23:27.326 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:51728)
+06:23:27.326 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:36477.
+06:23:27.326 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:36477 in 114s.
+06:23:27.434 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:36477.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="7096958d-8f50-4df4-b03f-a358c07ccfe4" testId="ff8c2689-6e3b-baab-84fc-25a17f46c5f1" testName="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;0797145155&quot;, expected: &quot;0797145155&quot;)" computerName="runnervmee2he" duration="00:00:00.0000220" startTime="2026-12-25T06:23:25.6424083+00:00" endTime="2026-12-25T06:23:25.6424085+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7096958d-8f50-4df4-b03f-a358c07ccfe4" />
+    <UnitTestResult executionId="87f865f9-327a-4313-b923-8a7da99e332b" testId="665f95b6-a3e5-686b-217c-8c6bd9199eb6" testName="AfifPbx.Tests.MediaTests.G711_round_trip_is_close(alaw: True)" computerName="runnervmee2he" duration="00:00:00.0083408" startTime="2026-12-25T06:23:25.6640619+00:00" endTime="2026-12-25T06:23:25.6640621+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="87f865f9-327a-4313-b923-8a7da99e332b" />
+    <UnitTestResult executionId="86d6a2e2-821b-4a35-9f78-60cad6e467e6" testId="6c0291ec-d1d3-2a7d-b669-4053b535dc4b" testName="AfifPbx.Tests.CallTests.Ivr_sends_the_caller_where_they_press" computerName="runnervmee2he" duration="00:00:04.3408767" startTime="2026-12-25T06:23:39.8967782+00:00" endTime="2026-12-25T06:23:39.8967785+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="86d6a2e2-821b-4a35-9f78-60cad6e467e6">
+      <Output>
+        <StdOut>06:23:35.591 [Information] SIP: SIP server listening on 127.0.0.1:32941
+06:23:35.595 [Information] SIP: Secure network SIP 32941 → 127.0.0.1:32813
+06:23:35.597 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:100@127.0.0.1:32941, callback period 115s.
+06:23:35.597 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:100@127.0.0.1:32941.
+06:23:35.597 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:32941 at udp:127.0.0.1:32941 for sip:100@127.0.0.1:32941.
+06:23:35.598 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:100@127.0.0.1:32941.
+06:23:35.599 [Information] SIP: Extension 100 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:33257)
+06:23:35.599 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:100@127.0.0.1:32941.
+06:23:35.599 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:100@127.0.0.1:32941 in 114s.
+06:23:35.600 [lib Debug] SIPRegistrationUserAgent: Starting SIPRegistrationUserAgent for sip:101@127.0.0.1:32941, callback period 115s.
+06:23:35.600 [lib Debug] SIPRegistrationUserAgent: Starting registration for sip:101@127.0.0.1:32941.
+06:23:35.600 [lib Debug] SIPRegistrationUserAgent: Initiating registration to 127.0.0.1:32941 at udp:127.0.0.1:32941 for sip:101@127.0.0.1:32941.
+06:23:35.600 [lib Debug] SIPRegistrationUserAgent: Server response Unauthorised received for sip:101@127.0.0.1:32941.
+06:23:35.601 [Information] SIP: Extension 101 registered (sipsorcery_v10.0.17.0 at udp:127.0.0.1:34639)
+06:23:35.601 [lib Debug] SIPRegistrationUserAgent: Server auth response Ok received for sip:101@127.0.0.1:32941.
+06:23:35.601 [lib Debug] SIPRegistrationUserAgent: SIPRegistrationUserAgent was successful, scheduling next registration to sip:101@127.0.0.1:32941 in 114s.
+06:23:35.601 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:44332 started.
+06:23:35.601 [lib Debug] SIPClientUserAgent: SIPClientUserAgent attempting to resolve 127.0.0.1:32941.
+06:23:35.601 [lib Debug] SIPClientUserAgent: SIPClientUserAgent resolved 127.0.0.1:32941 to udp:127.0.0.1:32941 in 0.01ms.
+06:23:35.601 [lib Debug] SIPUserAgent: Setting ring timeout of 20s.
+06:23:35.601 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:700@127.0.0.1:32941.
+06:23:35.602 [Information] SIP: SIP in INVITE udp:127.0.0.1:33257 call 13d0af2198d0411da7f2d0db833c1ab1: c=IN IP4 127.0.0.1 | m=audio 44332 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:35.602 [Information] SIP: SIP out 401 udp:127.0.0.1:33257 call 13d0af2198d0411da7f2d0db833c1ab1 contact (none): Unauthorised
+06:23:35.602 [lib Debug] SIPClientUserAgent: Response 401 Unauthorised for sip:700@127.0.0.1:32941.
+06:23:35.602 [Information] SIP: SIP in ACK udp:127.0.0.1:33257 call 13d0af2198d0411da7f2d0db833c1ab1
+06:23:35.603 [Information] SIP: SIP in INVITE udp:127.0.0.1:33257 call 13d0af2198d0411da7f2d0db833c1ab1: c=IN IP4 127.0.0.1 | m=audio 44332 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:35.603 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:35.603 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:35.603 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:700@127.0.0.1:32941.
+06:23:35.603 [lib Information] SIPUserAgent: Call attempt to sip:700@127.0.0.1:32941 received a trying response INVITE 100 Trying.
+06:23:35.603 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10000 started.
+06:23:35.603 [Information] SIP: Call from 100 to 700
+06:23:35.603 [Information] Calls: Call 9274d682b96a: sip:100[f1174bf56c] → ivr:700
+06:23:35.605 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:44332 and control destination 127.0.0.1:44333.
+06:23:35.605 [Information] SIP: Leg sip:100[f1174bf56c] answered: local 127.0.0.1:10000 → remote 127.0.0.1:44332, codec PCMU
+06:23:35.653 [Information] SIP: SIP out 200 udp:127.0.0.1:33257 call 13d0af2198d0411da7f2d0db833c1ab1 contact sip:127.0.0.1:32941: c=IN IP4 127.0.0.1 | m=audio 10000 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:35.654 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:700@127.0.0.1:32941.
+06:23:35.654 [Information] SIP: SIP in ACK udp:127.0.0.1:33257 call 13d0af2198d0411da7f2d0db833c1ab1
+06:23:35.654 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10000 and control destination 127.0.0.1:10001.
+06:23:35.654 [lib Information] SIPUserAgent: Call attempt to sip:700@127.0.0.1:32941 was answered.
+06:23:35.654 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 345416925 remote RTP endpoint 127.0.0.1:44332.
+06:23:35.654 [Information] SIP: Leg sip:100[f1174bf56c]: first RTP from 127.0.0.1:44332
+06:23:35.656 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 1125487244 remote RTP endpoint 127.0.0.1:10000.
+06:23:39.149 [lib Debug] MediaStream: Sending key audio RTCP packet size 100 to 127.0.0.1:44333.
+06:23:39.691 [lib Warning] NetServices: Address already in use exception attempting to bind socket, attempt 0.
+06:23:39.692 [lib Warning] NetServices: CreateRtpSocket failed to create and bind RTP socket(s) on 127.0.0.1:0, bind attempt 1.
+06:23:39.692 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:10002 started.
+06:23:39.692 [lib Debug] SIPUserAgent: Setting ring timeout of 8s.
+06:23:39.692 [lib Debug] SIPClientUserAgent: UAC commencing call to sip:127.0.0.1:34639.
+06:23:39.692 [Information] SIP: SIP out INVITE udp:127.0.0.1:34639 call dd19b67356bd4ecca2746f4684c2344c: c=IN IP4 127.0.0.1 | m=audio 10002 RTP/AVP 0 8 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:8 PCMA/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:39.692 [lib Information] SIPUserAgent: Incoming call request: udp:127.0.0.1:34639&lt;-udp:127.0.0.1:32941, uri:sip:127.0.0.1:34639.
+06:23:39.692 [lib Debug] SIPServerUserAgent: UAS call progressing with Trying.
+06:23:39.692 [lib Debug] SIPServerUserAgent: UAS call progressing with Ringing.
+06:23:39.693 [lib Debug] RTPChannel: RTPChannel for 127.0.0.1:59074 started.
+06:23:39.693 [lib Debug] SIPClientUserAgent: Information response 100 Trying for sip:127.0.0.1:34639.
+06:23:39.693 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:34639 received a trying response INVITE 100 Trying.
+06:23:39.693 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:10002 and control destination 127.0.0.1:10003.
+06:23:39.693 [Information] SIP: Leg sip:101[0501127604]: first RTP from 127.0.0.1:59074
+06:23:39.743 [Information] SIP: SIP in 200 udp:127.0.0.1:34639 call dd19b67356bd4ecca2746f4684c2344c contact sip:127.0.0.1:34639: c=IN IP4 127.0.0.1 | m=audio 59074 RTP/AVP 0 101 | a=rtpmap:0 PCMU/8000 | a=rtpmap:101 telephone-event/8000 | a=sendrecv
+06:23:39.743 [Information] SIP: SIP out ACK udp:127.0.0.1:34639 call dd19b67356bd4ecca2746f4684c2344c
+06:23:39.743 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:34639.
+06:23:39.743 [lib Debug] RTPSession: Setting remote audio track with sdp destination 127.0.0.1:59074 and control destination 127.0.0.1:59075.
+06:23:39.743 [lib Information] SIPUserAgent: Call attempt to sip:127.0.0.1:34639 was answered.
+06:23:39.743 [Information] SIP: Leg sip:101[0501127604] answered: local 127.0.0.1:10002 → remote 127.0.0.1:59074, codec PCMU
+06:23:39.743 [Information] Calls: Call 9274d682b96a: connected sip:100[f1174bf56c] ⇄ sip:101[0501127604]
+06:23:39.753 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 186207183 remote RTP endpoint 127.0.0.1:59074.
+06:23:39.756 [lib Debug] MediaStream: Set remote track (audio - index=0) SSRC to 274898129 remote RTP endpoint 127.0.0.1:10002.
+06:23:39.892 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:10001.
+06:23:39.892 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 44332, Control receiver on port 44333. Reason: call hungup.
+06:23:39.892 [lib Debug] RTPSession: RTCP BYE received for SSRC 345416925, reason call hungup.
+06:23:39.893 [Information] SIP: SIP in BYE udp:127.0.0.1:33257 call 13d0af2198d0411da7f2d0db833c1ab1 reason: (none)
+06:23:39.893 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:32941 SIP/2.0.
+06:23:39.893 [lib Debug] MediaStream: Sending key audio RTCP packet size 92 to 127.0.0.1:44333.
+06:23:39.893 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10000, Control receiver on port 10001. Reason: normal.
+06:23:39.893 [Information] SIP: Leg sip:100[f1174bf56c]: media closed (normal)
+06:23:39.893 [Information] SIP: Leg sip:100[f1174bf56c] ended (hangup): received 207 RTP packets, sent 209 frames, 0 send errors
+06:23:39.893 [Information] Calls: Call 9274d682b96a: bridge ended (sip:100[f1174bf56c]: hangup; sip:101[0501127604]: up)
+06:23:39.893 [lib Debug] MediaStream: Sending key audio RTCP packet size 120 to 127.0.0.1:59075.
+06:23:39.893 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 10002, Control receiver on port 10003. Reason: call hungup.
+06:23:39.893 [Information] SIP: Leg sip:101[0501127604]: media closed (call hungup)
+06:23:39.893 [lib Debug] RTPSession: RTCP BYE received for SSRC 274898129, reason call hungup.
+06:23:39.893 [Information] SIP: Leg sip:101[0501127604] ended (hangup): received 11 RTP packets, sent 7 frames, 0 send errors
+06:23:39.894 [Information] SIP: SIP out BYE udp:127.0.0.1:34639 call dd19b67356bd4ecca2746f4684c2344c reason: (none)
+06:23:39.894 [lib Debug] SIPClientUserAgent: Response 200 Ok for sip:127.0.0.1:32941.
+06:23:39.894 [lib Information] SIPUserAgent: Remote call party hungup BYE sip:127.0.0.1:34639 SIP/2.0.
+06:23:39.894 [lib Debug] MediaStream: Sending key audio RTCP packet size 96 to 127.0.0.1:10003.
+06:23:39.894 [lib Debug] RTPChannel: RTPChannel closing, RTP receiver on port 59074, Control receiver on port 59075. Reason: call hungup.
+06:23:39.894 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:101@127.0.0.1:32941.
+06:23:39.894 [lib Debug] SIPRegistrationUserAgent: Stopping SIP registration user agent for sip:100@127.0.0.1:32941.</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="0586c32d-7917-4c89-8124-fc3c9e626eeb" testId="2a4350db-6c8a-f80c-82a4-a5b9443e6ab7" testName="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;100&quot;, expected: &quot;100&quot;)" computerName="runnervmee2he" duration="00:00:00.0000126" startTime="2026-12-25T06:23:25.6022098+00:00" endTime="2026-12-25T06:23:25.6022099+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0586c32d-7917-4c89-8124-fc3c9e626eeb" />
+    <UnitTestResult executionId="e5f7fc1c-c4b5-4af3-b020-ee03080a02d5" testId="614cbb5b-45fe-5550-98e2-0faf7bf750e6" testName="AfifPbx.Tests.WinUsbChooseTests.Network_interface_is_never_taken_for_voice" computerName="runnervmee2he" duration="00:00:00.0181818" startTime="2026-12-25T06:23:25.6471167+00:00" endTime="2026-12-25T06:23:25.6471169+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e5f7fc1c-c4b5-4af3-b020-ee03080a02d5" />
+    <UnitTestResult executionId="dd428745-53e7-4950-87d2-534423fae622" testId="1dafe072-ab02-7f97-f901-3bdbf581fd59" testName="AfifPbx.Tests.TelegramTests.Test_message_explains_a_wrong_chat_id" computerName="runnervmee2he" duration="00:00:00.0025378" startTime="2026-12-25T06:23:48.5173478+00:00" endTime="2026-12-25T06:23:48.5173482+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dd428745-53e7-4950-87d2-534423fae622" />
+    <UnitTestResult executionId="fb18c1c4-7884-458d-82d2-ac682bcc6b58" testId="d386b4ac-25e9-3004-5539-b0547e82e4b2" testName="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;96265339421&quot;, expected: &quot;+96265339421&quot;)" computerName="runnervmee2he" duration="00:00:00.0149485" startTime="2026-12-25T06:23:25.5935206+00:00" endTime="2026-12-25T06:23:25.5935208+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="fb18c1c4-7884-458d-82d2-ac682bcc6b58" />
+    <UnitTestResult executionId="4c719198-d409-48d5-9f46-891643c9e338" testId="6254cec5-7354-e0f1-7267-a2383e965002" testName="AfifPbx.Tests.TailscaleTests.Parses_signed_out_state_with_login_link" computerName="runnervmee2he" duration="00:00:00.0001474" startTime="2026-12-25T06:23:47.5521157+00:00" endTime="2026-12-25T06:23:47.5521159+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4c719198-d409-48d5-9f46-891643c9e338" />
+    <UnitTestResult executionId="b9150c88-51a2-4f8d-895c-817abefb9be5" testId="2453b076-9e52-d1ad-7edb-01c1c97e7b8d" testName="AfifPbx.Tests.TailscaleTests.Rejects_names_that_are_not_full_hostnames" computerName="runnervmee2he" duration="00:00:00.0008701" startTime="2026-12-25T06:23:47.5609514+00:00" endTime="2026-12-25T06:23:47.5609517+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b9150c88-51a2-4f8d-895c-817abefb9be5" />
+    <UnitTestResult executionId="6c14cfee-7c4b-4896-99af-7b11761bfccd" testId="72146e29-03bd-5145-3cd6-2e7d1ea781d6" testName="AfifPbx.Tests.WinUsbChooseTests.Nothing_answering_means_no_choice" computerName="runnervmee2he" duration="00:00:00.0003521" startTime="2026-12-25T06:23:25.6485548+00:00" endTime="2026-12-25T06:23:25.6485550+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6c14cfee-7c4b-4896-99af-7b11761bfccd" />
+    <UnitTestResult executionId="a8a03d4a-af75-4e4b-b3d7-6affc80f779a" testId="cdf530d3-dd84-94d5-03bc-4b03b4e40158" testName="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;065339421&quot;, expected: &quot;065339421&quot;)" computerName="runnervmee2he" duration="00:00:00.0000088" startTime="2026-12-25T06:23:25.6405993+00:00" endTime="2026-12-25T06:23:25.6405995+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a8a03d4a-af75-4e4b-b3d7-6affc80f779a" />
+    <UnitTestResult executionId="893f292b-ee9f-4726-821b-6a71672b565a" testId="6e087f88-9f35-42a4-cfcc-61c3c5efe2d1" testName="AfifPbx.Tests.SmsPduTests.Encodes_reference_submit" computerName="runnervmee2he" duration="00:00:00.0046351" startTime="2026-12-25T06:23:25.6609157+00:00" endTime="2026-12-25T06:23:25.6609158+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="893f292b-ee9f-4726-821b-6a71672b565a" />
+    <UnitTestResult executionId="c656db4e-a159-44de-8f5b-59cf124e5afb" testId="cf797701-0b4d-3924-eaf7-8457fd2977de" testName="AfifPbx.Tests.MediaTests.G711_round_trip_is_close(alaw: False)" computerName="runnervmee2he" duration="00:00:00.0003182" startTime="2026-12-25T06:23:25.6664917+00:00" endTime="2026-12-25T06:23:25.6664918+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c656db4e-a159-44de-8f5b-59cf124e5afb" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="AfifPbx.Tests.TelegramTests.Nothing_is_sent_when_switched_off" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="c4c29cd5-47fc-38a2-2461-29fdbee10395">
+      <Execution id="158b6209-cba8-4567-a447-e32479cc90e1" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TelegramTests" name="Nothing_is_sent_when_switched_off" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Calls_are_recorded_when_enabled" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="a017d54d-c41f-c0b2-b04e-fec1d5149e88">
+      <Execution id="6521e3cd-c6e6-4bd3-bdb2-e43e73c92fa3" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Calls_are_recorded_when_enabled" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.WinUsbChooseTests.Nothing_answering_means_no_choice" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="72146e29-03bd-5145-3cd6-2e7d1ea781d6">
+      <Execution id="6c14cfee-7c4b-4896-99af-7b11761bfccd" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.WinUsbChooseTests" name="Nothing_answering_means_no_choice" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Calling_an_outside_number_uses_the_gsm_line" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="a0855bed-1484-cefe-f9c8-61dfec685300">
+      <Execution id="9536ad01-224b-46b8-92e2-e063d734a380" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Calling_an_outside_number_uses_the_gsm_line" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Ivr_sends_the_caller_where_they_press" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="6c0291ec-d1d3-2a7d-b669-4053b535dc4b">
+      <Execution id="86d6a2e2-821b-4a35-9f78-60cad6e467e6" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Ivr_sends_the_caller_where_they_press" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.SmsPduTests.Splits_long_arabic_into_parts" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="76f0a048-5b17-7537-ea94-445075f3d6be">
+      <Execution id="e434aad8-c3f5-4fe7-a52e-a2b3f480feee" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.SmsPduTests" name="Splits_long_arabic_into_parts" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;100&quot;, expected: &quot;100&quot;)" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="2a4350db-6c8a-f80c-82a4-a5b9443e6ab7">
+      <Execution id="0586c32d-7917-4c89-8124-fc3c9e626eeb" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.NumberFormTests" name="Numbers_without_plus_but_with_jordan_code_become_international" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Phone_that_requires_srtp_is_answered_with_srtp_and_hears_audio" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="b3a85191-277f-6c27-def9-a63c6e302ebf">
+      <Execution id="71197ee4-693c-4cdf-87f3-e61d613aa64f" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Phone_that_requires_srtp_is_answered_with_srtp_and_hears_audio" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Sms_waits_for_an_offline_phone_and_is_delivered_when_it_registers" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="d7afc11e-f181-dcde-c538-53dbbaea0d3d">
+      <Execution id="feb73156-5465-4462-bcf7-31689658e112" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Sms_waits_for_an_offline_phone_and_is_delivered_when_it_registers" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.SmsPduTests.Decodes_gsm7_reference_pdu" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="5076654c-9698-342d-9312-809915004346">
+      <Execution id="f1759854-b48e-4d69-9b5b-3e09cc646970" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.SmsPduTests" name="Decodes_gsm7_reference_pdu" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.WinUsbChooseTests.Settings_override_detection" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="1ae1ec3d-f807-d1bc-5aed-a48e0f2b2177">
+      <Execution id="0243d035-6d88-49c4-a1f3-344126946049" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.WinUsbChooseTests" name="Settings_override_detection" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TailscaleTests.Status_serializes_like_the_web_panel_does" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="ddff3acd-dfd8-da10-ec35-75d73bc9b00f">
+      <Execution id="15322bac-1e10-48e5-8734-470d8154a929" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TailscaleTests" name="Status_serializes_like_the_web_panel_does" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;96265339421&quot;, expected: &quot;+96265339421&quot;)" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="d386b4ac-25e9-3004-5539-b0547e82e4b2">
+      <Execution id="fb18c1c4-7884-458d-82d2-ac682bcc6b58" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.NumberFormTests" name="Numbers_without_plus_but_with_jordan_code_become_international" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TailscaleTests.Rejects_names_that_are_not_full_hostnames" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="2453b076-9e52-d1ad-7edb-01c1c97e7b8d">
+      <Execution id="b9150c88-51a2-4f8d-895c-817abefb9be5" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TailscaleTests" name="Rejects_names_that_are_not_full_hostnames" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot; 962797145155&quot;, expected: &quot;+962797145155&quot;)" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="573a5958-c662-18b6-0f9a-bc0a3e5f0837">
+      <Execution id="ed63cc43-cd1e-4edf-8606-4bfd774f5094" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.NumberFormTests" name="Numbers_without_plus_but_with_jordan_code_become_international" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.WinUsbChooseTests.Classic_three_port_stick_picks_pcui_and_voice" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="619f5edd-9399-1e13-e727-08c1411e1956">
+      <Execution id="7f94ed38-d0e6-43a8-8a08-567d49d4c554" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.WinUsbChooseTests" name="Classic_three_port_stick_picks_pcui_and_voice" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TailscaleTests.Domain_without_token_says_what_record_to_create" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="c4368315-8116-d85a-714f-9253ea57fdda">
+      <Execution id="7b9fae0c-467f-455c-a534-d0e643919cb1" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TailscaleTests" name="Domain_without_token_says_what_record_to_create" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Phone_on_the_secure_network_reaches_the_pbx_through_the_relay" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="60e3ad52-e24b-c37d-6d3b-e9df05e80300">
+      <Execution id="1a045ca4-ffbf-4439-a966-83112842cdb3" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Phone_on_the_secure_network_reaches_the_pbx_through_the_relay" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.MediaTests.G711_round_trip_is_close(alaw: False)" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="cf797701-0b4d-3924-eaf7-8457fd2977de">
+      <Execution id="c656db4e-a159-44de-8f5b-59cf124e5afb" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.MediaTests" name="G711_round_trip_is_close" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TelegramTests.Forwards_sms_and_missed_gsm_calls_but_not_answered_or_internal_calls" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="5624d81e-e9ac-c5fc-c70d-3839dfa13e74">
+      <Execution id="cdd17e20-1dec-4b3e-a26f-77d8d56e8fbc" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TelegramTests" name="Forwards_sms_and_missed_gsm_calls_but_not_answered_or_internal_calls" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TailscaleTests.Switching_on_starts_the_built_in_engine_and_switching_off_stops_it" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="ba421149-3283-17c7-67b2-1d95ed21d18c">
+      <Execution id="a507959b-3ead-464f-8b67-b8286ae00381" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TailscaleTests" name="Switching_on_starts_the_built_in_engine_and_switching_off_stops_it" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TailscaleTests.Old_bridge_token_is_kept_for_the_domain" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="280f5a58-62cc-9a9c-05e1-20f2d532fe2d">
+      <Execution id="ef3ef44e-a80f-4adc-8247-0cbc0038a886" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TailscaleTests" name="Old_bridge_token_is_kept_for_the_domain" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;065339421&quot;, expected: &quot;065339421&quot;)" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="cdf530d3-dd84-94d5-03bc-4b03b4e40158">
+      <Execution id="a8a03d4a-af75-4e4b-b3d7-6affc80f779a" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.NumberFormTests" name="Numbers_without_plus_but_with_jordan_code_become_international" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;+962797145155&quot;, expected: &quot;+962797145155&quot;)" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="87875056-81e4-20dd-b4a4-bef672fc5fbe">
+      <Execution id="b806a2d1-9ed0-4b4e-bd61-8a95ef3ac1a8" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.NumberFormTests" name="Numbers_without_plus_but_with_jordan_code_become_international" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Phones_can_text_each_other" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="3817f5db-0d09-a3d7-0acc-39637258c61a">
+      <Execution id="759be89d-14d7-41fb-b314-d5337da76de4" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Phones_can_text_each_other" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.SmsPduTests.Decodes_ucs2_arabic" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="16f6afa4-dd0b-777b-8c7b-70629a832f55">
+      <Execution id="893fe77b-81b0-482b-9741-ad5e4579656f" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.SmsPduTests" name="Decodes_ucs2_arabic" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;0797145155&quot;, expected: &quot;0797145155&quot;)" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="ff8c2689-6e3b-baab-84fc-25a17f46c5f1">
+      <Execution id="7096958d-8f50-4df4-b03f-a358c07ccfe4" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.NumberFormTests" name="Numbers_without_plus_but_with_jordan_code_become_international" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.WinUsbChooseTests.Network_interface_is_never_taken_for_voice" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="614cbb5b-45fe-5550-98e2-0faf7bf750e6">
+      <Execution id="e5f7fc1c-c4b5-4af3-b020-ee03080a02d5" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.WinUsbChooseTests" name="Network_interface_is_never_taken_for_voice" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TailscaleTests.Points_the_domain_at_the_secure_network_address" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="ca7ab5e2-7960-97ff-2008-2fd73235ad90">
+      <Execution id="bc1add53-afbf-4ecf-8f3d-3fcf80219fa9" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TailscaleTests" name="Points_the_domain_at_the_secure_network_address" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.MediaTests.Wav_round_trip_and_resample" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="4c605078-45a2-0e73-24af-dc24eae27d12">
+      <Execution id="7638a96f-9a20-4bf9-a4aa-9ae11c86ac4d" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.MediaTests" name="Wav_round_trip_and_resample" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Ring_group_rings_every_member_and_connects_the_one_who_answers" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="62049dc0-88a6-ae98-a077-536bd9184233">
+      <Execution id="67a38ac8-8b38-4414-b3c0-9bbf3a6a1473" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Ring_group_rings_every_member_and_connects_the_one_who_answers" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.SmsPduTests.Decodes_multipart_headers" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="b07f2ee5-34c5-c5d1-d921-f7c4666f22de">
+      <Execution id="8b9fab0b-cd10-4e28-93ba-edf0efe8f9f3" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.SmsPduTests" name="Decodes_multipart_headers" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Sms_are_received_and_sent" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="7c116479-a691-42e3-5a6f-831c7cb81e22">
+      <Execution id="7321a4e0-2ad1-48b1-99a6-aef5c5b532ab" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Sms_are_received_and_sent" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TailscaleTests.Parses_signed_out_state_with_login_link" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="6254cec5-7354-e0f1-7267-a2383e965002">
+      <Execution id="4c719198-d409-48d5-9f46-891643c9e338" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TailscaleTests" name="Parses_signed_out_state_with_login_link" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Phone_on_the_extra_sip_port_is_called_from_that_port" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="bd0fb5ba-4768-4b0b-9687-921d8e0757c5">
+      <Execution id="455ab574-1c57-477f-b412-9b88c652fd01" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Phone_on_the_extra_sip_port_is_called_from_that_port" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;00962797145155&quot;, expected: &quot;00962797145155&quot;)" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="3aca23b1-cd80-6465-ef65-934eb749f852">
+      <Execution id="63248902-1cf2-41f8-b3ac-6b43e11bb597" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.NumberFormTests" name="Numbers_without_plus_but_with_jordan_code_become_international" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.SmsPduTests.Encodes_reference_submit" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="6e087f88-9f35-42a4-cfcc-61c3c5efe2d1">
+      <Execution id="893f292b-ee9f-4726-821b-6a71672b565a" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.SmsPduTests" name="Encodes_reference_submit" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TelegramTests.Test_message_explains_a_wrong_chat_id" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="1dafe072-ab02-7f97-f901-3bdbf581fd59">
+      <Execution id="dd428745-53e7-4950-87d2-534423fae622" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TelegramTests" name="Test_message_explains_a_wrong_chat_id" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Wrong_password_cannot_register" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="b535b518-d965-1847-5c0c-c22e53c5fa4e">
+      <Execution id="a8defe17-0949-436f-8ab0-32dadc7fa6f9" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Wrong_password_cannot_register" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Incoming_sms_reaches_the_phone_and_its_reply_goes_out_on_the_sim" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="610a92ab-0f99-2174-9a47-dbf50d724dfd">
+      <Execution id="fd3615df-8262-4c1b-8714-632562064e9b" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Incoming_sms_reaches_the_phone_and_its_reply_goes_out_on_the_sim" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.NumberFormTests.Numbers_without_plus_but_with_jordan_code_become_international(dialed: &quot;962797145155&quot;, expected: &quot;+962797145155&quot;)" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="e80668b4-dc98-0131-ab99-29d38a4109fb">
+      <Execution id="c062fc1d-ddee-4f43-875c-0d60a0304c6b" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.NumberFormTests" name="Numbers_without_plus_but_with_jordan_code_become_international" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TailscaleTests.Parses_tailscale_status" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="5ef60a33-3443-fd62-bc6a-f8a6ade44602">
+      <Execution id="4c799fbc-b5cc-4b67-a91b-367a8831e5eb" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TailscaleTests" name="Parses_tailscale_status" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.MediaTests.Dtmf_survives_g711" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="8c2ec327-074c-cafe-219f-9c665f714029">
+      <Execution id="6607d3ba-81ab-48a2-b9f6-2ff6488d00d6" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.MediaTests" name="Dtmf_survives_g711" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.TelegramTests.Keeps_messages_while_offline_and_sends_them_later" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="ff6fea4a-1d21-3364-5425-f4c65ba55d78">
+      <Execution id="f40848f3-aa7f-48d9-8115-db3fd38431a6" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.TelegramTests" name="Keeps_messages_while_offline_and_sends_them_later" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.MediaTests.G711_round_trip_is_close(alaw: True)" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="665f95b6-a3e5-686b-217c-8c6bd9199eb6">
+      <Execution id="87f865f9-327a-4313-b923-8a7da99e332b" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.MediaTests" name="G711_round_trip_is_close" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.MessageTextTests.Unwraps_linphone_cpim" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="c70cefcb-86ab-583a-53f8-f5a19c5ec5f1">
+      <Execution id="ecef6cc6-cb6d-4a81-903b-c6d466c00a11" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.MessageTextTests" name="Unwraps_linphone_cpim" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Unavailable_extension_goes_to_voicemail" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="07b10915-d6ed-7184-26ab-8c88b9418fd7">
+      <Execution id="c591f934-eb16-4ce1-a841-39ef3b41acf9" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Unavailable_extension_goes_to_voicemail" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.MediaTests.Dtmf_detects_every_key_and_ignores_noise" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="65bd4a84-559c-cb5f-f193-f22525f6f0d7">
+      <Execution id="29b93066-ea01-4670-8570-046a00e7b9de" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.MediaTests" name="Dtmf_detects_every_key_and_ignores_noise" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Extensions_register_and_call_each_other_with_audio_both_ways" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="04c6df6e-ed33-f378-e1eb-a439611632c1">
+      <Execution id="8a0272f2-8549-444c-b8ba-a93fffccd70b" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Extensions_register_and_call_each_other_with_audio_both_ways" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Pbx_calls_a_phone_on_the_secure_network_with_audio_both_ways" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="eaa469e2-9ccc-73b1-108d-99e35888d13e">
+      <Execution id="14069dcd-97b5-40d8-be47-6fdbdb4d5d13" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Pbx_calls_a_phone_on_the_secure_network_with_audio_both_ways" />
+    </UnitTest>
+    <UnitTest name="AfifPbx.Tests.CallTests.Incoming_gsm_call_rings_the_inbound_destination" storage="/home/runner/work/pbx-domain/pbx-domain/native/tests/afifpbx.tests/bin/release/net8.0/afifpbx.tests.dll" id="6f7ec7ed-f9aa-d6a4-ea97-49bbab0c7368">
+      <Execution id="89014c72-16b5-4f18-9ebb-d76e94309074" />
+      <TestMethod codeBase="/home/runner/work/PBX-domain/PBX-domain/native/tests/AfifPbx.Tests/bin/Release/net8.0/AfifPbx.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="AfifPbx.Tests.CallTests" name="Incoming_gsm_call_rings_the_inbound_destination" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="a0855bed-1484-cefe-f9c8-61dfec685300" executionId="9536ad01-224b-46b8-92e2-e063d734a380" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c4c29cd5-47fc-38a2-2461-29fdbee10395" executionId="158b6209-cba8-4567-a447-e32479cc90e1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5076654c-9698-342d-9312-809915004346" executionId="f1759854-b48e-4d69-9b5b-3e09cc646970" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="62049dc0-88a6-ae98-a077-536bd9184233" executionId="67a38ac8-8b38-4414-b3c0-9bbf3a6a1473" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ff6fea4a-1d21-3364-5425-f4c65ba55d78" executionId="f40848f3-aa7f-48d9-8115-db3fd38431a6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6f7ec7ed-f9aa-d6a4-ea97-49bbab0c7368" executionId="89014c72-16b5-4f18-9ebb-d76e94309074" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="573a5958-c662-18b6-0f9a-bc0a3e5f0837" executionId="ed63cc43-cd1e-4edf-8606-4bfd774f5094" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="280f5a58-62cc-9a9c-05e1-20f2d532fe2d" executionId="ef3ef44e-a80f-4adc-8247-0cbc0038a886" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eaa469e2-9ccc-73b1-108d-99e35888d13e" executionId="14069dcd-97b5-40d8-be47-6fdbdb4d5d13" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="610a92ab-0f99-2174-9a47-dbf50d724dfd" executionId="fd3615df-8262-4c1b-8714-632562064e9b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b07f2ee5-34c5-c5d1-d921-f7c4666f22de" executionId="8b9fab0b-cd10-4e28-93ba-edf0efe8f9f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="07b10915-d6ed-7184-26ab-8c88b9418fd7" executionId="c591f934-eb16-4ce1-a841-39ef3b41acf9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="76f0a048-5b17-7537-ea94-445075f3d6be" executionId="e434aad8-c3f5-4fe7-a52e-a2b3f480feee" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4c605078-45a2-0e73-24af-dc24eae27d12" executionId="7638a96f-9a20-4bf9-a4aa-9ae11c86ac4d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c4368315-8116-d85a-714f-9253ea57fdda" executionId="7b9fae0c-467f-455c-a534-d0e643919cb1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e80668b4-dc98-0131-ab99-29d38a4109fb" executionId="c062fc1d-ddee-4f43-875c-0d60a0304c6b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5ef60a33-3443-fd62-bc6a-f8a6ade44602" executionId="4c799fbc-b5cc-4b67-a91b-367a8831e5eb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c70cefcb-86ab-583a-53f8-f5a19c5ec5f1" executionId="ecef6cc6-cb6d-4a81-903b-c6d466c00a11" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="619f5edd-9399-1e13-e727-08c1411e1956" executionId="7f94ed38-d0e6-43a8-8a08-567d49d4c554" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="04c6df6e-ed33-f378-e1eb-a439611632c1" executionId="8a0272f2-8549-444c-b8ba-a93fffccd70b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3aca23b1-cd80-6465-ef65-934eb749f852" executionId="63248902-1cf2-41f8-b3ac-6b43e11bb597" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="5624d81e-e9ac-c5fc-c70d-3839dfa13e74" executionId="cdd17e20-1dec-4b3e-a26f-77d8d56e8fbc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b3a85191-277f-6c27-def9-a63c6e302ebf" executionId="71197ee4-693c-4cdf-87f3-e61d613aa64f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bd0fb5ba-4768-4b0b-9687-921d8e0757c5" executionId="455ab574-1c57-477f-b412-9b88c652fd01" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b535b518-d965-1847-5c0c-c22e53c5fa4e" executionId="a8defe17-0949-436f-8ab0-32dadc7fa6f9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a017d54d-c41f-c0b2-b04e-fec1d5149e88" executionId="6521e3cd-c6e6-4bd3-bdb2-e43e73c92fa3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ddff3acd-dfd8-da10-ec35-75d73bc9b00f" executionId="15322bac-1e10-48e5-8734-470d8154a929" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="87875056-81e4-20dd-b4a4-bef672fc5fbe" executionId="b806a2d1-9ed0-4b4e-bd61-8a95ef3ac1a8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="16f6afa4-dd0b-777b-8c7b-70629a832f55" executionId="893fe77b-81b0-482b-9741-ad5e4579656f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="65bd4a84-559c-cb5f-f193-f22525f6f0d7" executionId="29b93066-ea01-4670-8570-046a00e7b9de" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3817f5db-0d09-a3d7-0acc-39637258c61a" executionId="759be89d-14d7-41fb-b314-d5337da76de4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1ae1ec3d-f807-d1bc-5aed-a48e0f2b2177" executionId="0243d035-6d88-49c4-a1f3-344126946049" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ba421149-3283-17c7-67b2-1d95ed21d18c" executionId="a507959b-3ead-464f-8b67-b8286ae00381" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ca7ab5e2-7960-97ff-2008-2fd73235ad90" executionId="bc1add53-afbf-4ecf-8f3d-3fcf80219fa9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7c116479-a691-42e3-5a6f-831c7cb81e22" executionId="7321a4e0-2ad1-48b1-99a6-aef5c5b532ab" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8c2ec327-074c-cafe-219f-9c665f714029" executionId="6607d3ba-81ab-48a2-b9f6-2ff6488d00d6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="60e3ad52-e24b-c37d-6d3b-e9df05e80300" executionId="1a045ca4-ffbf-4439-a966-83112842cdb3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d7afc11e-f181-dcde-c538-53dbbaea0d3d" executionId="feb73156-5465-4462-bcf7-31689658e112" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ff8c2689-6e3b-baab-84fc-25a17f46c5f1" executionId="7096958d-8f50-4df4-b03f-a358c07ccfe4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="665f95b6-a3e5-686b-217c-8c6bd9199eb6" executionId="87f865f9-327a-4313-b923-8a7da99e332b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6c0291ec-d1d3-2a7d-b669-4053b535dc4b" executionId="86d6a2e2-821b-4a35-9f78-60cad6e467e6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2a4350db-6c8a-f80c-82a4-a5b9443e6ab7" executionId="0586c32d-7917-4c89-8124-fc3c9e626eeb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="614cbb5b-45fe-5550-98e2-0faf7bf750e6" executionId="e5f7fc1c-c4b5-4af3-b020-ee03080a02d5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1dafe072-ab02-7f97-f901-3bdbf581fd59" executionId="dd428745-53e7-4950-87d2-534423fae622" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d386b4ac-25e9-3004-5539-b0547e82e4b2" executionId="fb18c1c4-7884-458d-82d2-ac682bcc6b58" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6254cec5-7354-e0f1-7267-a2383e965002" executionId="4c719198-d409-48d5-9f46-891643c9e338" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2453b076-9e52-d1ad-7edb-01c1c97e7b8d" executionId="b9150c88-51a2-4f8d-895c-817abefb9be5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="72146e29-03bd-5145-3cd6-2e7d1ea781d6" executionId="6c14cfee-7c4b-4896-99af-7b11761bfccd" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cdf530d3-dd84-94d5-03bc-4b03b4e40158" executionId="a8a03d4a-af75-4e4b-b3d7-6affc80f779a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6e087f88-9f35-42a4-cfcc-61c3c5efe2d1" executionId="893f292b-ee9f-4726-821b-6a71672b565a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="cf797701-0b4d-3924-eaf7-8457fd2977de" executionId="c656db4e-a159-44de-8f5b-59cf124e5afb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="51" executed="51" passed="51" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.8.2+699d445a1a (64-bit .NET 8.0.34)
+[xUnit.net 00:00:00.20]   Discovering: AfifPbx.Tests
+[xUnit.net 00:00:00.42]   Discovered:  AfifPbx.Tests
+[xUnit.net 00:00:00.42]   Starting:    AfifPbx.Tests
+[xUnit.net 00:00:23.46]   Finished:    AfifPbx.Tests
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="runnervmee2he" outcome="Warning" timestamp="2026-12-25T06:23:48.5857306+00:00">
+        <Text>Data collector 'Blame' message: All tests finished running, Sequence file will not be generated.</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>
