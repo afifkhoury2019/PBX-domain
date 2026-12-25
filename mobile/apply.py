@@ -57,6 +57,9 @@ def edit(path, old, new, count=1, regex=False):
 
 
 print("== Gradle project")
+# Linphone's SDK is published as "5.6.+" (moving alpha builds); a newer alpha changed its API and broke the
+# build (Dec 2026). Stay on the SDK of the last good AFIF Phone build (5.6.0-alpha.222).
+edit(os.path.join(L, "gradle", "libs.versions.toml"), 'linphone = "5.6.+"', 'linphone = "[5.6.0-alpha.222,5.6.0-alpha.223)"')
 kotlin_ver = re.search(r'^kotlin\s*=\s*"([^"]+)"', read(os.path.join(L, "gradle", "libs.versions.toml")), re.M).group(1)
 print("  Kotlin", kotlin_ver)
 edit(os.path.join(L, "settings.gradle.kts"), 'include(":app")', 'include(":app")\ninclude(":tailscale")')
