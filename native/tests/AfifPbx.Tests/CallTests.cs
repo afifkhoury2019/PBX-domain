@@ -192,6 +192,7 @@ internal sealed class LibraryLogs : Microsoft.Extensions.Logging.ILoggerFactory
     }
 }
 
+[Collection("Secrets")] // they share the machine key in Secrets (PbxEngine points it at its data folder)
 public sealed class CallTests : IDisposable
 {
     private readonly ITestOutputHelper _out;

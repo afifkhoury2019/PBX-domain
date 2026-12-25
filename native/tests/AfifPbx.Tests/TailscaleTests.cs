@@ -3,6 +3,7 @@ using Xunit;
 
 namespace AfifPbx.Tests;
 
+[Collection("Secrets")] // they share the machine key in Secrets (PbxEngine points it at its data folder)
 public class TailscaleTests
 {
     private const string RunningJson = """

@@ -27,6 +27,7 @@ internal sealed class FakeTelegram : HttpMessageHandler
     }
 }
 
+[Collection("Secrets")] // they share the machine key in Secrets (PbxEngine points it at its data folder)
 public class TelegramTests
 {
     private const string Token = "123456789:AAFakeTokenForTestsOnly_abcdefghijklmnop";
