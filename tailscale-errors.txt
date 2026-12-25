@@ -1,0 +1,16 @@
+12-25 06:55:06.470  2974  2974 W Monkey  : args: [-p, com.afiftech.phone, -c, android.intent.category.LAUNCHER, 1]
+12-25 06:55:06.472  2974  2974 W Monkey  :  arg: "com.afiftech.phone"
+12-25 06:55:06.472  2974  2974 W Monkey  : data="com.afiftech.phone"
+12-25 06:55:07.429  3072  3072 W .afiftech.phone: Unexpected CPU variant for x86: x86_64.
+12-25 06:55:07.429  3072  3072 W .afiftech.phone: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-25 06:55:07.454  3072  3072 E .afiftech.phone: Not starting debugger since process cannot load the jdwp agent.
+12-25 06:55:08.789   521   541 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{7c630de u0 com.afiftech.phone/org.linphone.ui.main.MainActivity t8}
+12-25 06:55:08.789   521   541 W ActivityTaskManager: Activity pause timeout for ActivityRecord{7c630de u0 com.afiftech.phone/org.linphone.ui.main.MainActivity t8}
+12-25 06:55:09.738  3072  3072 W .afiftech.phone: Long monitor contention with owner Core Thread (3178) at boolean org.linphone.core.CoreImpl.isAutoIterateEnabled()(r8-map-id-9f3d38a9ea3ffa90488ddacb6cb122c8c7f6638b7a32f911547f84af80ab5394:8) waiters=0 in org.linphone.core.MagicSearch org.linphone.core.CoreImpl.createMagicSearch() for 1.051s
+12-25 06:55:11.834   521  1940 W InputManager-JNI: Input channel object '4ef3375 Splash Screen com.afiftech.phone (client)' was disposed without first being removed with the input manager!
+12-25 06:55:13.341  1488  3203 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 06:55:34.260  1488  3652 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 06:55:54.185  3072  3072 E .afiftech.phone: Invalid resource ID 0x00000000.
+12-25 06:55:59.675  5232  5361 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 06:56:08.689   521   904 E AppOps  : Bad call made by uid 10097. Package "com.afiftech.phone" does not belong to uid 10097.
+12-25 06:56:08.691   521   904 E AppOps  : java.lang.SecurityException: Specified package "com.afiftech.phone" under uid 10097 but it is not
