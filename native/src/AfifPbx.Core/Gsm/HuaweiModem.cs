@@ -604,6 +604,7 @@ public sealed class HuaweiModem : IDisposable
     {
         var at = _at;
         if (at is null || Status.State is not ("ready" or "no-voice")) return false;
+        await at.SendAsync("AT+CMGF=0").ConfigureAwait(false); // PDU mode — the setting is shared by all the dongle's ports
         foreach (var (pdu, len) in SmsPdu.EncodeSubmit(number, text))
         {
             var r = await at.SendWithPromptAsync($"AT+CMGS={len}", pdu).ConfigureAwait(false);

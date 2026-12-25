@@ -243,7 +243,8 @@ class AfifSipBridgeService : Service() {
         val callId = req.first("Call-ID") ?: return
         if (dialogs.containsKey(callId)) { respond(req, 486, "Busy Here"); return }
         val rawNumber = uriUser(req.first("To")) ?: uriUser(req.start) ?: ""
-        val number = try { java.net.URLDecoder.decode(rawNumber, "UTF-8") } catch (_: Throwable) { rawNumber }
+        // URLDecoder turns "+" into a space (form encoding) and the number lost its "+": decode %XX only
+        val number = try { android.net.Uri.decode(rawNumber) } catch (_: Throwable) { rawNumber }
         // *116# and similar GSM service codes are USSD, not calls. Send them to the
         // dongle and end the local call immediately; the result comes back as a chat.
         if (number.matches(Regex("^\\*[0-9*#]+#$"))) {
@@ -256,7 +257,7 @@ class AfifSipBridgeService : Service() {
         dialogs[callId] = d
         Log.i("AFIF-BRIDGE", "INVITE $callId number=$number sdp=${req.body.replace("\r\n", "|")}")
         respond(req, 100, "Trying")
-        respond(req, 180, "Ringing", toTag = d.toTag)
+        // no 180 yet: the ring-back tone starts when the PBX reports that the far end is really ringing
         send(JSONObject().put("type", "dial").put("number", number))
     }
 
@@ -366,6 +367,7 @@ class AfifSipBridgeService : Service() {
                     o.optString("number"),
                     o.optString("name")
                 )
+                "ringing" -> outgoingRinging()
                 "answered" -> outgoingAnswered()
                 "hangup" -> remoteHangup()
                 "sms" -> localSms(o.optString("from"), o.optString("text"))
@@ -394,6 +396,12 @@ class AfifSipBridgeService : Service() {
         sendInviteToLocal(d, contact.uri, number, rem = true).also {
             if (!it) { dialogs.remove(id); rtp.close() }
         }
+    }
+
+    private fun outgoingRinging() {
+        val d = dialogs.values.firstOrNull { !it.incoming && !it.answered } ?: return
+        val req = d.request ?: return
+        respond(req, 180, "Ringing", toTag = d.toTag)
     }
 
     private fun outgoingAnswered() {

@@ -75,7 +75,14 @@ public sealed class WsLeg : CallLeg
         Inbound.Push(Audio.BytesToSamples(bytes));
     }
 
-    public override void SendRinging() { /* the "ring" control message already told the phone it's ringing */ }
+    /// <summary>The far end is ringing (GSM alerting): the phone may start its ring-back tone now.
+    /// (When the phone is the one being called, its "ring" control message already said so.)</summary>
+    public override void SendRinging()
+    {
+        if (State == LegState.Ended) return;
+        if (_connection is { IsOpen: true } conn)
+            _ = conn.SendControlAsync(new { type = "ringing", callId = CallId });
+    }
 
     public override Task<bool> AnswerAsync()
     {

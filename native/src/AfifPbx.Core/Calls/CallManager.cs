@@ -132,6 +132,7 @@ public sealed class CallManager
             string number = dialed;
             if (!string.IsNullOrEmpty(s.OutboundStripPrefix) && number.StartsWith(s.OutboundStripPrefix))
                 number = number[s.OutboundStripPrefix.Length..];
+            number = InternationalForm(number);
             try
             {
                 if (Regex.IsMatch(dialed, s.OutboundPattern)) return "gsm:" + number;
@@ -381,6 +382,17 @@ public sealed class CallManager
 
     // ------------------------------------------------------------------ GSM out
 
+    /// <summary>
+    /// A Jordanian number written with the country code but without "+" or "00" (962XXXXXXXX, e.g. when a phone
+    /// app dropped the "+") would be dialled by the network as a local number and fail with an operator message.
+    /// Local Jordanian numbers always start with 0, so 962… with 8–9 more digits is always international.
+    /// </summary>
+    public static string InternationalForm(string number)
+    {
+        number = number.Trim();
+        return Regex.IsMatch(number, @"^962\d{8,9}$") ? "+" + number : number;
+    }
+
     private async Task DialGsmAsync(ActiveCall call, CallLeg caller, string number)
     {
         var preferred = Ext(call.From)?.DongleId;
@@ -408,7 +420,8 @@ public sealed class CallManager
         // Don't start the app's local ringback until the GSM network actually starts
         // alerting. Sending 180 immediately produced several local ring tones before
         // the real network ringback/announcement began.
-        await Task.WhenAny(gsm.AlertedTask, gsm.EndedTask, caller.EndedTask, Task.Delay(1_500)).ConfigureAwait(false);
+        // (the network usually takes 2–5 s to reach the other phone; wait for that, however long it takes)
+        await Task.WhenAny(gsm.AlertedTask, gsm.AnsweredTask, gsm.EndedTask, caller.EndedTask, Task.Delay(60_000)).ConfigureAwait(false);
         if (!caller.IsEnded && gsm.State == LegState.Ringing) caller.SendRinging();
         await Task.WhenAny(gsm.AnsweredTask, caller.EndedTask, Task.Delay(75_000)).ConfigureAwait(false);
         if (caller.IsEnded) { gsm.Hangup(); return; }
